@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T02:53+09:00",
+ "updated_at": "2026-11-29T11:43+09:00",
  "sources": {
   "사람인": {
    "ok": false,
@@ -11,7 +11,7 @@
   },
   "알바몬/알바천국": {
    "ok": true,
-   "count": 65
+   "count": 64
   }
  },
  "posts": [
@@ -946,19 +946,19 @@
    "first_seen": "2026-11-26"
   },
   {
-   "id": "알바몬:120524067",
+   "id": "알바몬:120524091",
    "source": "알바몬",
    "type": "알바",
    "title": "[Btv] 전주보도국 뉴스AD 채용 (뉴스라이브진행/영상편집/가공 등등)",
    "org": "SK브로드밴드",
-   "url": "https://www.albamon.com/jobs/detail/120524067",
+   "url": "https://www.albamon.com/jobs/detail/120524091",
    "deadline": "2026-12-02",
    "location": "전북 전주시",
    "pay": "월급 3,052,100 원",
    "edu": "학력무관",
    "student": true,
    "content": true,
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-29"
   },
   {
    "id": "링커리어:367505",
@@ -2086,34 +2086,34 @@
    "first_seen": "2026-11-25"
   },
   {
-   "id": "알바천국:148363804",
-   "source": "알바천국",
-   "type": "알바",
-   "title": "[3달단기/숏폼보기] SNS(T사) 영상콘텐츠 모니터링(상담X) Qsvx",
-   "org": "T사 모니터링센터(TCK)",
-   "url": "https://www.alba.co.kr/job/Detail?adid=148363804",
-   "deadline": "2026-12-08",
-   "location": "",
-   "pay": "월급 2,560,000 원",
-   "edu": "학력무관",
-   "student": true,
-   "content": true,
-   "first_seen": "2026-11-26"
-  },
-  {
-   "id": "알바천국:148389930",
+   "id": "알바천국:148442150",
    "source": "알바천국",
    "type": "알바",
    "title": "[3달단기/숏폼보기] SNS(T사) 영상콘텐츠 모니터링(상담X) Qsvx",
    "org": "(주)트랜스코스모스코리아",
-   "url": "https://www.alba.co.kr/job/Detail?adid=148389930",
+   "url": "https://www.alba.co.kr/job/Detail?adid=148442150",
    "deadline": "2026-12-08",
    "location": "서울 용산구",
    "pay": "월급 2,560,000 원",
    "edu": "학력무관",
    "student": true,
    "content": true,
-   "first_seen": "2026-11-26"
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "알바천국:148425668",
+   "source": "알바천국",
+   "type": "알바",
+   "title": "[3달단기/숏폼보기] SNS(T사) 영상콘텐츠 모니터링(상담X) Qsvx",
+   "org": "T사 모니터링센터(TCK)",
+   "url": "https://www.alba.co.kr/job/Detail?adid=148425668",
+   "deadline": "2026-12-08",
+   "location": "",
+   "pay": "월급 2,560,000 원",
+   "edu": "학력무관",
+   "student": true,
+   "content": true,
+   "first_seen": "2026-11-29"
   },
   {
    "id": "링커리어:367539",
@@ -2686,21 +2686,6 @@
    "first_seen": "2026-11-28"
   },
   {
-   "id": "알바몬:120523837",
-   "source": "알바몬",
-   "type": "알바",
-   "title": "[홍대입구역/12시 출근] 팟빵 유튜브 신규 프로그램 촬영,편집PD 채용",
-   "org": "팟빵 / ㈜엠제이플렉스",
-   "url": "https://www.albamon.com/jobs/detail/120523837",
-   "deadline": "2026-12-12",
-   "location": "서울 마포구",
-   "pay": "연봉 30,000,000 원",
-   "edu": "학력무관",
-   "student": true,
-   "content": true,
-   "first_seen": "2026-11-28"
-  },
-  {
    "id": "알바몬:120522862",
    "source": "알바몬",
    "type": "알바",
@@ -2710,6 +2695,21 @@
    "deadline": "2026-12-12",
    "location": "서울 서초구",
    "pay": "월급 2,410,000 원",
+   "edu": "학력무관",
+   "student": true,
+   "content": true,
+   "first_seen": "2026-11-28"
+  },
+  {
+   "id": "알바몬:120523837",
+   "source": "알바몬",
+   "type": "알바",
+   "title": "[홍대입구역/12시 출근] 팟빵 유튜브 신규 프로그램 촬영,편집PD 채용",
+   "org": "팟빵 / ㈜엠제이플렉스",
+   "url": "https://www.albamon.com/jobs/detail/120523837",
+   "deadline": "2026-12-12",
+   "location": "서울 마포구",
+   "pay": "연봉 30,000,000 원",
    "edu": "학력무관",
    "student": true,
    "content": true,
@@ -6376,15 +6376,15 @@
    "first_seen": "2026-11-28"
   },
   {
-   "id": "알바천국:148437854",
-   "source": "알바천국",
+   "id": "알바몬:120543651",
+   "source": "알바몬",
    "type": "알바",
-   "title": "(12월 31일 마감) [추가 모집] 영상편집 프리랜서 모집합니다",
-   "org": "데이올뉴",
-   "url": "https://www.alba.co.kr/job/Detail?adid=148437854",
+   "title": "[재택/외주 경력자] 유튜브 롤(LoL) 초단기 하이라이트 쇼츠 편집자",
+   "org": "바잉포트",
+   "url": "https://www.albamon.com/jobs/detail/120543651",
    "deadline": null,
    "location": "",
-   "pay": "시급 11,000 원",
+   "pay": "주급 84,000 원",
    "edu": "학력무관",
    "student": true,
    "content": true,
@@ -6404,6 +6404,21 @@
    "student": true,
    "content": true,
    "first_seen": "2026-11-25"
+  },
+  {
+   "id": "알바천국:148437854",
+   "source": "알바천국",
+   "type": "알바",
+   "title": "(12월 31일 마감) [추가 모집] 영상편집 프리랜서 모집합니다",
+   "org": "데이올뉴",
+   "url": "https://www.alba.co.kr/job/Detail?adid=148437854",
+   "deadline": null,
+   "location": "",
+   "pay": "시급 11,000 원",
+   "edu": "학력무관",
+   "student": true,
+   "content": true,
+   "first_seen": "2026-11-29"
   },
   {
    "id": "알바천국:148227130",
