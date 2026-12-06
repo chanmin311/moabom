@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T03:30+09:00",
+ "updated_at": "2026-12-06T11:51+09:00",
  "sources": {
   "사람인": {
    "ok": false,
@@ -11,7 +11,7 @@
   },
   "알바몬/알바천국": {
    "ok": true,
-   "count": 61
+   "count": 60
   }
  },
  "posts": [
@@ -451,6 +451,21 @@
    "first_seen": "2026-12-02"
   },
   {
+   "id": "알바천국:148543117",
+   "source": "알바천국",
+   "type": "알바",
+   "title": "[인기채용/숏폼보기] SNS(T사) 숏폼 콘텐츠 모니터링 Qwe6",
+   "org": "(주)트랜스코스모스코리아",
+   "url": "https://www.alba.co.kr/job/Detail?adid=148543117",
+   "deadline": "2026-12-08",
+   "location": "부산 중구",
+   "pay": "월급 2,560,000 원",
+   "edu": "학력무관",
+   "student": true,
+   "content": true,
+   "first_seen": "2026-12-06"
+  },
+  {
    "id": "링커리어:369092",
    "source": "링커리어",
    "type": "대외활동",
@@ -691,19 +706,19 @@
    "first_seen": "2026-12-04"
   },
   {
-   "id": "알바천국:148467043",
+   "id": "알바천국:148558520",
    "source": "알바천국",
    "type": "알바",
-   "title": "[인기채용/숏폼보기] SNS(T사) 숏폼 콘텐츠 모니터링 Qwe6",
-   "org": "(주)트랜스코스모스코리아",
-   "url": "https://www.alba.co.kr/job/Detail?adid=148467043",
+   "title": "[비트망고] 게임 광고 영상 제작 보조",
+   "org": "(주)비트망고",
+   "url": "https://www.alba.co.kr/job/Detail?adid=148558520",
    "deadline": "2026-12-09",
-   "location": "부산 중구",
-   "pay": "월급 2,560,000 원",
+   "location": "경기 성남시",
+   "pay": "시급 11,020 원",
    "edu": "학력무관",
    "student": true,
    "content": true,
-   "first_seen": "2026-12-05"
+   "first_seen": "2026-12-06"
   },
   {
    "id": "링커리어:369272",
@@ -1874,21 +1889,6 @@
    "student": true,
    "content": true,
    "first_seen": "2026-12-02"
-  },
-  {
-   "id": "링커리어:367935",
-   "source": "링커리어",
-   "type": "대외활동",
-   "title": "[용인청년LAB] 2026년 12월 청년 프로그램 참여자 모집 | MERRY LAB-MAS!",
-   "org": "아토플래닛주식회사",
-   "url": "https://linkareer.com/activity/367935",
-   "deadline": "2026-12-14",
-   "location": "",
-   "pay": "",
-   "edu": "",
-   "student": true,
-   "content": false,
-   "first_seen": "2026-12-01"
   },
   {
    "id": "링커리어:368535",
@@ -6188,6 +6188,21 @@
    "org": "밍글링",
    "url": "https://linkareer.com/activity/369314",
    "deadline": "2027-03-05",
+   "location": "",
+   "pay": "",
+   "edu": "",
+   "student": true,
+   "content": false,
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "링커리어:369336",
+   "source": "링커리어",
+   "type": "대외활동",
+   "title": "더매진 비영리 장학플랫폼 창업 멤버 상시 모집",
+   "org": "효림의료재단 효림요양병원",
+   "url": "https://linkareer.com/activity/369336",
+   "deadline": "2027-03-06",
    "location": "",
    "pay": "",
    "edu": "",
