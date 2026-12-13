@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T11:58+09:00",
+ "updated_at": "2026-12-13T10:41+09:00",
  "sources": {
   "사람인": {
    "ok": false,
@@ -11,25 +11,10 @@
   },
   "알바몬/알바천국": {
    "ok": true,
-   "count": 56
+   "count": 54
   }
  },
  "posts": [
-  {
-   "id": "알바천국:148633549",
-   "source": "알바천국",
-   "type": "알바",
-   "title": "[엠베스트][엘리하이] 동영상 강의 촬영 및 업무 보조 (왕초보 가능)",
-   "org": "메가스터디교육 컨텐츠제작팀(초)",
-   "url": "https://www.alba.co.kr/job/Detail?adid=148633549",
-   "deadline": "2026-12-12",
-   "location": "서울 서초구",
-   "pay": "월급 2,156,880 원",
-   "edu": "학력무관",
-   "student": true,
-   "content": true,
-   "first_seen": "2026-12-10"
-  },
   {
    "id": "링커리어:370567",
    "source": "링커리어",
@@ -209,6 +194,21 @@
    "student": true,
    "content": true,
    "first_seen": "2026-12-11"
+  },
+  {
+   "id": "알바천국:148670337",
+   "source": "알바천국",
+   "type": "알바",
+   "title": "교육관리 보조 구인(수업준비물 준비, 사진촬영, 강의실정리 단순 보조)",
+   "org": "한국경영행정연구원 주식회사",
+   "url": "https://www.alba.co.kr/job/Detail?adid=148670337",
+   "deadline": "2026-12-13",
+   "location": "",
+   "pay": "시급 11,000 원",
+   "edu": "고등학교 졸업 이상",
+   "student": true,
+   "content": true,
+   "first_seen": "2026-12-13"
   },
   {
    "id": "링커리어:369714",
@@ -451,21 +451,6 @@
    "first_seen": "2026-12-12"
   },
   {
-   "id": "알바몬:120742811",
-   "source": "알바몬",
-   "type": "알바",
-   "title": "[SK에코플랜트] [서울 종로구] 사내 영상 콘텐츠 제작 담당 채용",
-   "org": "SK에코플랜트",
-   "url": "https://www.albamon.com/jobs/detail/120742811",
-   "deadline": "2026-12-15",
-   "location": "서울 종로구",
-   "pay": "월급 2,667,720 원",
-   "edu": "학력무관",
-   "student": true,
-   "content": true,
-   "first_seen": "2026-12-12"
-  },
-  {
    "id": "알바몬:120739848",
    "source": "알바몬",
    "type": "알바",
@@ -479,6 +464,21 @@
    "student": true,
    "content": true,
    "first_seen": "2026-12-12"
+  },
+  {
+   "id": "알바천국:148670664",
+   "source": "알바천국",
+   "type": "알바",
+   "title": "[엠베스트][엘리하이] 동영상 강의 촬영 및 업무 보조 (왕초보 가능)",
+   "org": "메가스터디교육 컨텐츠제작팀(초)",
+   "url": "https://www.alba.co.kr/job/Detail?adid=148670664",
+   "deadline": "2026-12-15",
+   "location": "서울 서초구",
+   "pay": "월급 2,156,880 원",
+   "edu": "학력무관",
+   "student": true,
+   "content": true,
+   "first_seen": "2026-12-13"
   },
   {
    "id": "링커리어:370815",
@@ -721,6 +721,21 @@
    "first_seen": "2026-12-12"
   },
   {
+   "id": "알바몬:120721165",
+   "source": "알바몬",
+   "type": "알바",
+   "title": "[KBS/신입가능/경력무관] 뉴스영상 인제스트 담당 모집",
+   "org": "㈜크릭앤리버엔터테인먼트",
+   "url": "https://www.albamon.com/jobs/detail/120721165",
+   "deadline": "2026-12-16",
+   "location": "서울 영등포구",
+   "pay": "월급 2,173,600 원",
+   "edu": "학력무관",
+   "student": true,
+   "content": true,
+   "first_seen": "2026-12-13"
+  },
+  {
    "id": "링커리어:370486",
    "source": "링커리어",
    "type": "대외활동",
@@ -929,6 +944,21 @@
    "student": false,
    "content": true,
    "first_seen": "2026-12-10"
+  },
+  {
+   "id": "알바몬:120736448",
+   "source": "알바몬",
+   "type": "알바",
+   "title": "[YTN] 편집4부 PD 모집 (22:00 - 05:00근무)",
+   "org": "㈜크릭앤리버엔터테인먼트",
+   "url": "https://www.albamon.com/jobs/detail/120736448",
+   "deadline": "2026-12-17",
+   "location": "서울 마포구",
+   "pay": "월급 2,904,000 원",
+   "edu": "학력무관",
+   "student": true,
+   "content": true,
+   "first_seen": "2026-12-13"
   },
   {
    "id": "링커리어:370496",
@@ -1216,49 +1246,49 @@
    "first_seen": "2026-12-05"
   },
   {
-   "id": "알바몬:120726318",
+   "id": "알바몬:120738018",
    "source": "알바몬",
    "type": "알바",
-   "title": "[CJENM/스펙up/휴학생가능] NS) 영상에디터 아르바이트 모집",
-   "org": "CJ ENM",
-   "url": "https://www.albamon.com/jobs/detail/120726318",
+   "title": "YTN 편집4부 PD 채용 [DMC/야간/신입가능/격일]",
+   "org": "YTN",
+   "url": "https://www.albamon.com/jobs/detail/120738018",
    "deadline": "2026-12-18",
    "location": "서울 마포구",
-   "pay": "월급 2,250,000 원",
+   "pay": "월급 2,904,000 원",
    "edu": "학력무관",
    "student": true,
    "content": true,
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-13"
   },
   {
-   "id": "알바몬:120726317",
+   "id": "알바몬:120737939",
    "source": "알바몬",
    "type": "알바",
-   "title": "[CJENM/스펙up/휴학생가능] 미디어 영상에디터 아르바이트 모집",
-   "org": "CJ ENM",
-   "url": "https://www.albamon.com/jobs/detail/120726317",
+   "title": "[DMC/야간] YTN 편집4부 PD 채용",
+   "org": "YTN",
+   "url": "https://www.albamon.com/jobs/detail/120737939",
    "deadline": "2026-12-18",
    "location": "서울 마포구",
-   "pay": "월급 2,250,000 원",
+   "pay": "월급 2,904,000 원",
    "edu": "학력무관",
    "student": true,
    "content": true,
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-13"
   },
   {
-   "id": "알바몬:120726316",
+   "id": "알바몬:120729659",
    "source": "알바몬",
    "type": "알바",
-   "title": "[CJENM/스펙up/휴학생가능] 미디어 운영에디터 모집",
-   "org": "CJ ENM",
-   "url": "https://www.albamon.com/jobs/detail/120726316",
+   "title": "[목동/편집] SBS 예능, 드라마, 교양 유튜브 영상 편집",
+   "org": "SBS",
+   "url": "https://www.albamon.com/jobs/detail/120729659",
    "deadline": "2026-12-18",
-   "location": "서울 마포구",
-   "pay": "월급 2,250,000 원",
-   "edu": "학력무관",
-   "student": true,
+   "location": "서울 양천구",
+   "pay": "월급 2,286,880 원",
+   "edu": "대학(2,3년제) 졸업 이상",
+   "student": false,
    "content": true,
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-13"
   },
   {
    "id": "링커리어:370561",
@@ -1274,6 +1304,21 @@
    "student": true,
    "content": false,
    "first_seen": "2026-12-12"
+  },
+  {
+   "id": "알바몬:120735798",
+   "source": "알바몬",
+   "type": "알바",
+   "title": "[10시출근/ 역세권] 천재교과서 촬영스텝 모집 (2명)",
+   "org": "촬영 보조/단순업무/ 구내식당",
+   "url": "https://www.albamon.com/jobs/detail/120735798",
+   "deadline": "2026-12-19",
+   "location": "서울 금천구",
+   "pay": "월급 2,232,000 원",
+   "edu": "학력무관",
+   "student": true,
+   "content": true,
+   "first_seen": "2026-12-13"
   },
   {
    "id": "링커리어:370812",
@@ -2116,19 +2161,19 @@
    "first_seen": "2026-12-09"
   },
   {
-   "id": "알바몬:120747616",
+   "id": "알바몬:120746618",
    "source": "알바몬",
    "type": "알바",
-   "title": "[MBN미디어텍/매일방송] 영상편집부 인제스트 채용 /평일교대근무/신입O",
-   "org": "매일방송",
-   "url": "https://www.albamon.com/jobs/detail/120747616",
+   "title": "[KBS/여의도] 방송 프로그램 야외촬영 보조 채용 (신입가능)",
+   "org": "한국방송공사/KBS/여의도근무/본사근무/촬영보조",
+   "url": "https://www.albamon.com/jobs/detail/120746618",
    "deadline": "2026-12-22",
-   "location": "서울 중구",
-   "pay": "월급 2,650,000 원",
+   "location": "서울 영등포구",
+   "pay": "월급 2,173,600 원",
    "edu": "학력무관",
    "student": true,
    "content": true,
-   "first_seen": "2026-12-12"
+   "first_seen": "2026-12-13"
   },
   {
    "id": "알바몬:120747648",
@@ -2155,6 +2200,21 @@
    "deadline": "2026-12-22",
    "location": "서울 중구",
    "pay": "월급 2,220,000 원",
+   "edu": "학력무관",
+   "student": true,
+   "content": true,
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "알바몬:120747616",
+   "source": "알바몬",
+   "type": "알바",
+   "title": "[MBN미디어텍/매일방송] 영상편집부 인제스트 채용 /평일교대근무/신입O",
+   "org": "매일방송",
+   "url": "https://www.albamon.com/jobs/detail/120747616",
+   "deadline": "2026-12-22",
+   "location": "서울 중구",
+   "pay": "월급 2,650,000 원",
    "edu": "학력무관",
    "student": true,
    "content": true,
@@ -3014,21 +3074,6 @@
    "student": true,
    "content": false,
    "first_seen": "2026-12-09"
-  },
-  {
-   "id": "알바몬:120721556",
-   "source": "알바몬",
-   "type": "알바",
-   "title": "[중견기업/광화문/시사] TV조선 온라인콘텐츠팀 영상편집 채용",
-   "org": "MJ플렉스",
-   "url": "https://www.albamon.com/jobs/detail/120721556",
-   "deadline": "2026-12-30",
-   "location": "서울 중구",
-   "pay": "월급 2,204,000 원",
-   "edu": "학력무관",
-   "student": true,
-   "content": true,
-   "first_seen": "2026-12-11"
   },
   {
    "id": "링커리어:370814",
@@ -6301,36 +6346,6 @@
    "first_seen": "2026-12-12"
   },
   {
-   "id": "알바몬:120672792",
-   "source": "알바몬",
-   "type": "알바",
-   "title": "[월250-400만/유튜브편집] 영상촬영, 편집자 ★★급구★★",
-   "org": "일월그룹",
-   "url": "https://www.albamon.com/jobs/detail/120672792",
-   "deadline": null,
-   "location": "경기도 파주시",
-   "pay": "연봉 36,000,000 원",
-   "edu": "학력무관",
-   "student": true,
-   "content": true,
-   "first_seen": "2026-12-10"
-  },
-  {
-   "id": "알바몬:120672790",
-   "source": "알바몬",
-   "type": "알바",
-   "title": "★기본급+인센(동종업최대지급)★유튜브/릴스/숏츠 좋아한다면?",
-   "org": "일월그룹",
-   "url": "https://www.albamon.com/jobs/detail/120672790",
-   "deadline": null,
-   "location": "경기도 파주시",
-   "pay": "연봉 36,000,000 원",
-   "edu": "학력무관",
-   "student": true,
-   "content": true,
-   "first_seen": "2026-12-10"
-  },
-  {
    "id": "알바몬:120742465",
    "source": "알바몬",
    "type": "알바",
@@ -6466,21 +6481,6 @@
    "first_seen": "2026-12-09"
   },
   {
-   "id": "알바천국:148615535",
-   "source": "알바천국",
-   "type": "알바",
-   "title": "단기알바 영상제작자 구함(어도비 프리미어프로 사용자)",
-   "org": "주식회사 에이치투솔루션",
-   "url": "https://www.alba.co.kr/job/Detail?adid=148615535",
-   "deadline": null,
-   "location": "경기 시흥시",
-   "pay": "시급 10,320 원",
-   "edu": "학력무관",
-   "student": true,
-   "content": true,
-   "first_seen": "2026-12-10"
-  },
-  {
    "id": "알바천국:148599622",
    "source": "알바천국",
    "type": "알바",
@@ -6496,6 +6496,36 @@
    "first_seen": "2026-12-09"
   },
   {
+   "id": "알바천국:148578630",
+   "source": "알바천국",
+   "type": "알바",
+   "title": "쇼츠 촬영및 편집가능한 직원 구합니다/초중영어가능자도 모집",
+   "org": "리딩체크",
+   "url": "https://www.alba.co.kr/job/Detail?adid=148578630",
+   "deadline": null,
+   "location": "부산 강서구",
+   "pay": "시급 18,000 원",
+   "edu": "학력무관",
+   "student": true,
+   "content": true,
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "알바천국:148592439",
+   "source": "알바천국",
+   "type": "알바",
+   "title": "촬영스탭. 12월11일 문현BIFC 연말 파티 행사 일일스탭(영상,사진촬영)",
+   "org": "주식회사 케미캐스트",
+   "url": "https://www.alba.co.kr/job/Detail?adid=148592439",
+   "deadline": null,
+   "location": "부산 남구",
+   "pay": "일급 100,000 원",
+   "edu": "학력무관",
+   "student": true,
+   "content": true,
+   "first_seen": "2026-12-13"
+  },
+  {
    "id": "알바천국:148632240",
    "source": "알바천국",
    "type": "알바",
@@ -6509,21 +6539,6 @@
    "student": true,
    "content": true,
    "first_seen": "2026-12-11"
-  },
-  {
-   "id": "알바천국:148621071",
-   "source": "알바천국",
-   "type": "알바",
-   "title": "[링커리어] 사무보조(사이트/콘텐츠운영) 아르바이트 채용",
-   "org": "주식회사 링커리어",
-   "url": "https://www.alba.co.kr/job/Detail?adid=148621071",
-   "deadline": null,
-   "location": "서울 강남구",
-   "pay": "시급 10,320 원",
-   "edu": "학력무관",
-   "student": true,
-   "content": true,
-   "first_seen": "2026-12-10"
   },
   {
    "id": "알바천국:148534765",
@@ -6554,6 +6569,21 @@
    "student": true,
    "content": true,
    "first_seen": "2026-12-12"
+  },
+  {
+   "id": "알바천국:148672325",
+   "source": "알바천국",
+   "type": "알바",
+   "title": "평생교육콘텐츠 - 사무직 구인(초보가능)",
+   "org": "티에스멘토",
+   "url": "https://www.alba.co.kr/job/Detail?adid=148672325",
+   "deadline": null,
+   "location": "서울 성동구",
+   "pay": "연봉 30,000,000 원",
+   "edu": "고등학교 졸업 이상",
+   "student": true,
+   "content": true,
+   "first_seen": "2026-12-13"
   },
   {
    "id": "알바천국:148639256",
@@ -6644,21 +6674,6 @@
    "student": true,
    "content": true,
    "first_seen": "2026-12-11"
-  },
-  {
-   "id": "알바천국:148663908",
-   "source": "알바천국",
-   "type": "알바",
-   "title": "나누스튜디오 촬영보조·사진편집 직원 모집 (신입 가능)",
-   "org": "나누스튜디오",
-   "url": "https://www.alba.co.kr/job/Detail?adid=148663908",
-   "deadline": null,
-   "location": "충남 천안시",
-   "pay": "월급 2,000,000 원",
-   "edu": "학력무관",
-   "student": true,
-   "content": true,
-   "first_seen": "2026-12-12"
   }
  ]
 }
