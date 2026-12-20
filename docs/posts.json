@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T09:08+09:00",
+ "updated_at": "2026-12-21T00:32+09:00",
  "sources": {
   "사람인": {
    "ok": false,
@@ -11,220 +11,10 @@
   },
   "알바몬/알바천국": {
    "ok": true,
-   "count": 52
+   "count": 51
   }
  },
  "posts": [
-  {
-   "id": "링커리어:371967",
-   "source": "링커리어",
-   "type": "서포터즈",
-   "title": "스페인어 스터디원 모집",
-   "org": "연합동아리",
-   "url": "https://linkareer.com/activity/371967",
-   "deadline": "2026-12-20",
-   "location": "",
-   "pay": "",
-   "edu": "",
-   "student": true,
-   "content": false,
-   "first_seen": "2026-12-19"
-  },
-  {
-   "id": "링커리어:371806",
-   "source": "링커리어",
-   "type": "서포터즈",
-   "title": "AI 마케팅 동아리 ATTENTION 3기 모집",
-   "org": "ATTENTION",
-   "url": "https://linkareer.com/activity/371806",
-   "deadline": "2026-12-20",
-   "location": "",
-   "pay": "",
-   "edu": "",
-   "student": true,
-   "content": true,
-   "first_seen": "2026-12-17"
-  },
-  {
-   "id": "링커리어:371784",
-   "source": "링커리어",
-   "type": "서포터즈",
-   "title": "대학생 연합 마케팅 동아리 ‘MAKE IT (메이킷)’ 4기 모집",
-   "org": "MAKE IT",
-   "url": "https://linkareer.com/activity/371784",
-   "deadline": "2026-12-20",
-   "location": "",
-   "pay": "",
-   "edu": "",
-   "student": true,
-   "content": true,
-   "first_seen": "2026-12-18"
-  },
-  {
-   "id": "링커리어:371729",
-   "source": "링커리어",
-   "type": "서포터즈",
-   "title": "컴활 스터디원 모집",
-   "org": "연합동아리",
-   "url": "https://linkareer.com/activity/371729",
-   "deadline": "2026-12-20",
-   "location": "",
-   "pay": "",
-   "edu": "",
-   "student": true,
-   "content": false,
-   "first_seen": "2026-12-18"
-  },
-  {
-   "id": "링커리어:371440",
-   "source": "링커리어",
-   "type": "서포터즈",
-   "title": "털실공방 NEW MEMBER 모집",
-   "org": "연합동아리",
-   "url": "https://linkareer.com/activity/371440",
-   "deadline": "2026-12-20",
-   "location": "",
-   "pay": "",
-   "edu": "",
-   "student": true,
-   "content": false,
-   "first_seen": "2026-12-17"
-  },
-  {
-   "id": "링커리어:371427",
-   "source": "링커리어",
-   "type": "서포터즈",
-   "title": "[해봄] 좋은 일도 취향처럼! 대학생 봉사 동아리 신규 부원 모집",
-   "org": "해봄",
-   "url": "https://linkareer.com/activity/371427",
-   "deadline": "2026-12-20",
-   "location": "",
-   "pay": "",
-   "edu": "",
-   "student": true,
-   "content": false,
-   "first_seen": "2026-12-17"
-  },
-  {
-   "id": "링커리어:372170",
-   "source": "링커리어",
-   "type": "공모전",
-   "title": "2026 인천시민과 함께하는 성탄트리 사진공모전",
-   "org": "인천광역시기독교총연합회",
-   "url": "https://linkareer.com/activity/372170",
-   "deadline": "2026-12-20",
-   "location": "",
-   "pay": "",
-   "edu": "",
-   "student": true,
-   "content": false,
-   "first_seen": "2026-12-19"
-  },
-  {
-   "id": "링커리어:372080",
-   "source": "링커리어",
-   "type": "공모전",
-   "title": "감다쌀 릴스 챌린지",
-   "org": "사단법인 한국쌀산업연합회",
-   "url": "https://linkareer.com/activity/372080",
-   "deadline": "2026-12-20",
-   "location": "",
-   "pay": "",
-   "edu": "",
-   "student": true,
-   "content": true,
-   "first_seen": "2026-12-18"
-  },
-  {
-   "id": "링커리어:371730",
-   "source": "링커리어",
-   "type": "공모전",
-   "title": "2027 K-IBC 대학생 국제 창업 경진대회",
-   "org": "국제지도자연합",
-   "url": "https://linkareer.com/activity/371730",
-   "deadline": "2026-12-20",
-   "location": "",
-   "pay": "",
-   "edu": "",
-   "student": true,
-   "content": false,
-   "first_seen": "2026-12-17"
-  },
-  {
-   "id": "링커리어:371329",
-   "source": "링커리어",
-   "type": "공모전",
-   "title": "2027 관악아트홀 전시실 기획대관사업 공모",
-   "org": "관악문화재단",
-   "url": "https://linkareer.com/activity/371329",
-   "deadline": "2026-12-20",
-   "location": "",
-   "pay": "",
-   "edu": "",
-   "student": true,
-   "content": false,
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "링커리어:371155",
-   "source": "링커리어",
-   "type": "공모전",
-   "title": "한–스리랑카 수교 50주년 기념 로고 공모전",
-   "org": "외교부",
-   "url": "https://linkareer.com/activity/371155",
-   "deadline": "2026-12-20",
-   "location": "",
-   "pay": "",
-   "edu": "",
-   "student": true,
-   "content": false,
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "링커리어:370834",
-   "source": "링커리어",
-   "type": "공모전",
-   "title": "충청남도의회 '조례있슈' SNS의 팔로우 이벤트",
-   "org": "충청남도의회",
-   "url": "https://linkareer.com/activity/370834",
-   "deadline": "2026-12-20",
-   "location": "",
-   "pay": "",
-   "edu": "",
-   "student": true,
-   "content": true,
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "링커리어:371931",
-   "source": "링커리어",
-   "type": "인턴",
-   "title": "[오비맥주] 이천공장 품질보증팀 기술직 정규직 전환형 인턴 채용",
-   "org": "오비맥주",
-   "url": "https://linkareer.com/activity/371931",
-   "deadline": "2026-12-20",
-   "location": "",
-   "pay": "",
-   "edu": "",
-   "student": false,
-   "content": false,
-   "first_seen": "2026-12-18"
-  },
-  {
-   "id": "링커리어:371551",
-   "source": "링커리어",
-   "type": "인턴",
-   "title": "[MG캐피탈] 2027년 채용 연계형 인턴 채용공고",
-   "org": "MG캐피탈",
-   "url": "https://linkareer.com/activity/371551",
-   "deadline": "2026-12-20",
-   "location": "",
-   "pay": "",
-   "edu": "",
-   "student": false,
-   "content": false,
-   "first_seen": "2026-12-16"
-  },
   {
    "id": "링커리어:372217",
    "source": "링커리어",
@@ -436,6 +226,21 @@
    "first_seen": "2026-12-20"
   },
   {
+   "id": "링커리어:372413",
+   "source": "링커리어",
+   "type": "대외활동",
+   "title": "[얼리버드 마감임박] 1기 3명 중 1명 인턴 전환, 실무 동아리 \"헬로마이미 2기\" 모집",
+   "org": "주식회사 대시(DA-SH)",
+   "url": "https://linkareer.com/activity/372413",
+   "deadline": "2026-12-22",
+   "location": "",
+   "pay": "",
+   "edu": "",
+   "student": true,
+   "content": false,
+   "first_seen": "2026-12-21"
+  },
+  {
    "id": "링커리어:372282",
    "source": "링커리어",
    "type": "대외활동",
@@ -478,21 +283,6 @@
    "edu": "",
    "student": true,
    "content": true,
-   "first_seen": "2026-12-17"
-  },
-  {
-   "id": "링커리어:371607",
-   "source": "링커리어",
-   "type": "대외활동",
-   "title": "2027 조달청 국민기자단을 모집합니다!",
-   "org": "조달청",
-   "url": "https://linkareer.com/activity/371607",
-   "deadline": "2026-12-22",
-   "location": "",
-   "pay": "",
-   "edu": "",
-   "student": true,
-   "content": false,
    "first_seen": "2026-12-17"
   },
   {
@@ -796,34 +586,19 @@
    "first_seen": "2026-12-19"
   },
   {
-   "id": "알바몬:120843748",
+   "id": "알바몬:120856889",
    "source": "알바몬",
    "type": "알바",
-   "title": "YTN 울산취재본부 촬영/편집/행정 채용[신입가능/커리어UP]",
-   "org": "YTN",
-   "url": "https://www.albamon.com/jobs/detail/120843748",
+   "title": "[노량진] 평일 및 토,일 강의촬영 프리랜서 모집",
+   "org": "㈜케이지에듀원",
+   "url": "https://www.albamon.com/jobs/detail/120856889",
    "deadline": "2026-12-23",
-   "location": "울산 남구",
-   "pay": "월급 2,507,800 원",
-   "edu": "고등학교 졸업 이상",
-   "student": true,
-   "content": true,
-   "first_seen": "2026-12-19"
-  },
-  {
-   "id": "알바몬:120829771",
-   "source": "알바몬",
-   "type": "알바",
-   "title": "[CJ ENM/재택]글로벌향(일본)라이브커머스 제작조연출 or영상제작모집",
-   "org": "㈜인코스파트너스",
-   "url": "https://www.albamon.com/jobs/detail/120829771",
-   "deadline": "2026-12-23",
-   "location": "서울 마포구",
-   "pay": "월급 2,400,000 원",
+   "location": "서울 동작구",
+   "pay": "시급 10,320 원",
    "edu": "학력무관",
    "student": true,
    "content": true,
-   "first_seen": "2026-12-18"
+   "first_seen": "2026-12-21"
   },
   {
    "id": "링커리어:372233",
@@ -1396,6 +1171,21 @@
    "first_seen": "2026-12-19"
   },
   {
+   "id": "링커리어:370823",
+   "source": "링커리어",
+   "type": "공모전",
+   "title": "AiM 크리스마스 캐롤 '대놓고 AI' 작곡 공모전",
+   "org": "나인뮤직 아카데미",
+   "url": "https://linkareer.com/activity/370823",
+   "deadline": "2026-12-25",
+   "location": "",
+   "pay": "",
+   "edu": "",
+   "student": true,
+   "content": false,
+   "first_seen": "2026-12-21"
+  },
+  {
    "id": "링커리어:372245",
    "source": "링커리어",
    "type": "대외활동",
@@ -1784,6 +1574,21 @@
    "student": true,
    "content": true,
    "first_seen": "2026-12-16"
+  },
+  {
+   "id": "링커리어:370824",
+   "source": "링커리어",
+   "type": "공모전",
+   "title": "「제11회 국민노후보장패널조사 학술대회」 연구계획서 공모",
+   "org": "국민연금공단 국민연금연구원",
+   "url": "https://linkareer.com/activity/370824",
+   "deadline": "2026-12-27",
+   "location": "",
+   "pay": "",
+   "edu": "",
+   "student": true,
+   "content": false,
+   "first_seen": "2026-12-21"
   },
   {
    "id": "링커리어:371835",
@@ -2296,21 +2101,6 @@
    "first_seen": "2026-12-17"
   },
   {
-   "id": "링커리어:371610",
-   "source": "링커리어",
-   "type": "대외활동",
-   "title": "2026-2027 FLL KOREA 본선 대회 자원봉사자 모집",
-   "org": "사단법인상상",
-   "url": "https://linkareer.com/activity/371610",
-   "deadline": "2026-12-31",
-   "location": "",
-   "pay": "",
-   "edu": "",
-   "student": true,
-   "content": false,
-   "first_seen": "2026-12-17"
-  },
-  {
    "id": "링커리어:372370",
    "source": "링커리어",
    "type": "서포터즈",
@@ -2551,6 +2341,36 @@
    "first_seen": "2026-12-17"
   },
   {
+   "id": "링커리어:371418",
+   "source": "링커리어",
+   "type": "서포터즈",
+   "title": "대학생 연합 코딩동아리 | “CODE:ON” 신입 부원 모집!",
+   "org": "CODEON",
+   "url": "https://linkareer.com/activity/371418",
+   "deadline": "2026-12-31",
+   "location": "",
+   "pay": "",
+   "edu": "",
+   "student": true,
+   "content": false,
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "링커리어:371381",
+   "source": "링커리어",
+   "type": "서포터즈",
+   "title": "[보드배틀] 보드게임 & 친목 : 보드게임으로 친해질 사람 모여라!",
+   "org": "보드배틀 동아리",
+   "url": "https://linkareer.com/activity/371381",
+   "deadline": "2026-12-31",
+   "location": "",
+   "pay": "",
+   "edu": "",
+   "student": true,
+   "content": false,
+   "first_seen": "2026-12-21"
+  },
+  {
    "id": "링커리어:372082",
    "source": "링커리어",
    "type": "공모전",
@@ -2686,6 +2506,21 @@
    "first_seen": "2026-12-15"
   },
   {
+   "id": "링커리어:370826",
+   "source": "링커리어",
+   "type": "공모전",
+   "title": "2027 문학동아 신인상 공모",
+   "org": "문학동아",
+   "url": "https://linkareer.com/activity/370826",
+   "deadline": "2026-12-31",
+   "location": "",
+   "pay": "",
+   "edu": "",
+   "student": true,
+   "content": false,
+   "first_seen": "2026-12-21"
+  },
+  {
    "id": "링커리어:372234",
    "source": "링커리어",
    "type": "인턴",
@@ -2806,6 +2641,21 @@
    "first_seen": "2026-12-18"
   },
   {
+   "id": "링커리어:372420",
+   "source": "링커리어",
+   "type": "대외활동",
+   "title": "[십시일밥] 2027년 식품사업팀 신입 사무국원 모집 (~01.03 마감)",
+   "org": "십시일밥",
+   "url": "https://linkareer.com/activity/372420",
+   "deadline": "2027-01-03",
+   "location": "",
+   "pay": "",
+   "edu": "",
+   "student": true,
+   "content": false,
+   "first_seen": "2026-12-21"
+  },
+  {
    "id": "링커리어:372381",
    "source": "링커리어",
    "type": "대외활동",
@@ -2887,21 +2737,6 @@
    "title": "KT&G복지재단 2027년 아름드리 아동문화체험 대학생 봉사자 모집",
    "org": "사회복지법인 케이티앤지복지재단",
    "url": "https://linkareer.com/activity/371793",
-   "deadline": "2027-01-03",
-   "location": "",
-   "pay": "",
-   "edu": "",
-   "student": true,
-   "content": false,
-   "first_seen": "2026-12-17"
-  },
-  {
-   "id": "링커리어:371622",
-   "source": "링커리어",
-   "type": "대외활동",
-   "title": "[한국환경공단] 제 16기 한국환경공단 대학생 기자단 푸루미(美) 모집",
-   "org": "한국환경공단",
-   "url": "https://linkareer.com/activity/371622",
    "deadline": "2027-01-03",
    "location": "",
    "pay": "",
@@ -3946,6 +3781,21 @@
    "first_seen": "2026-12-15"
   },
   {
+   "id": "링커리어:371453",
+   "source": "링커리어",
+   "type": "인턴",
+   "title": "[삼일회계법인] AX Node 팀 프로젝트 인턴 채용",
+   "org": "삼일회계법인",
+   "url": "https://linkareer.com/activity/371453",
+   "deadline": "2027-01-22",
+   "location": "",
+   "pay": "",
+   "edu": "",
+   "student": false,
+   "content": false,
+   "first_seen": "2026-12-21"
+  },
+  {
    "id": "링커리어:372086",
    "source": "링커리어",
    "type": "공모전",
@@ -4004,6 +3854,21 @@
    "student": true,
    "content": false,
    "first_seen": "2026-12-17"
+  },
+  {
+   "id": "링커리어:370822",
+   "source": "링커리어",
+   "type": "공모전",
+   "title": "2027 KRISS 60초 숏폼 공모전 「측정으로 소개해요」",
+   "org": "한국표준과학연구원",
+   "url": "https://linkareer.com/activity/370822",
+   "deadline": "2027-01-29",
+   "location": "",
+   "pay": "",
+   "edu": "",
+   "student": true,
+   "content": true,
+   "first_seen": "2026-12-21"
   },
   {
    "id": "링커리어:371916",
@@ -4366,6 +4231,21 @@
    "first_seen": "2026-12-17"
   },
   {
+   "id": "링커리어:371413",
+   "source": "링커리어",
+   "type": "서포터즈",
+   "title": "북돋움 | 책과 사람을 잇는 독서 모임",
+   "org": "북돋움",
+   "url": "https://linkareer.com/activity/371413",
+   "deadline": "2027-03-14",
+   "location": "",
+   "pay": "",
+   "edu": "",
+   "student": true,
+   "content": false,
+   "first_seen": "2026-12-21"
+  },
+  {
    "id": "링커리어:371663",
    "source": "링커리어",
    "type": "서포터즈",
@@ -4387,21 +4267,6 @@
    "title": "[초보환영 / 남녀모집] 같이 농구할 20대 모집합니다!",
    "org": "어농어스",
    "url": "https://linkareer.com/activity/371468",
-   "deadline": "2027-03-15",
-   "location": "",
-   "pay": "",
-   "edu": "",
-   "student": true,
-   "content": false,
-   "first_seen": "2026-12-17"
-  },
-  {
-   "id": "링커리어:371458",
-   "source": "링커리어",
-   "type": "서포터즈",
-   "title": "❄️ 문화탐방 밍글링(Mingling) 2기 추가 멤버 모집",
-   "org": "밍글링",
-   "url": "https://linkareer.com/activity/371458",
    "deadline": "2027-03-15",
    "location": "",
    "pay": "",
@@ -4439,6 +4304,81 @@
    "student": true,
    "content": false,
    "first_seen": "2026-12-17"
+  },
+  {
+   "id": "링커리어:371416",
+   "source": "링커리어",
+   "type": "서포터즈",
+   "title": "음악은 취미로만, 밴드 OnAIR 3기 멤버 모집",
+   "org": "On Air 밴드",
+   "url": "https://linkareer.com/activity/371416",
+   "deadline": "2027-03-15",
+   "location": "",
+   "pay": "",
+   "edu": "",
+   "student": true,
+   "content": false,
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "링커리어:371412",
+   "source": "링커리어",
+   "type": "서포터즈",
+   "title": "볼링의 매력에 빠진 사람들! <볼매>",
+   "org": "볼매",
+   "url": "https://linkareer.com/activity/371412",
+   "deadline": "2027-03-15",
+   "location": "",
+   "pay": "",
+   "edu": "",
+   "student": true,
+   "content": false,
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "링커리어:371410",
+   "source": "링커리어",
+   "type": "서포터즈",
+   "title": "​[겨울 독서 동아리 '백야(白夜)' 부원 모집]",
+   "org": "백야(白夜)",
+   "url": "https://linkareer.com/activity/371410",
+   "deadline": "2027-03-15",
+   "location": "",
+   "pay": "",
+   "edu": "",
+   "student": true,
+   "content": false,
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "링커리어:371392",
+   "source": "링커리어",
+   "type": "서포터즈",
+   "title": "[Adobe 디자인툴 스터디] 디자인툴 3대장 Photoshop, Illustrator, InDesign 스터디",
+   "org": "Adobe 디자인툴 3대장 스터디",
+   "url": "https://linkareer.com/activity/371392",
+   "deadline": "2027-03-15",
+   "location": "",
+   "pay": "",
+   "edu": "",
+   "student": true,
+   "content": true,
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "링커리어:371389",
+   "source": "링커리어",
+   "type": "서포터즈",
+   "title": "[영상편집 스터디] 모여봐요 편집의 숲 3기 모집",
+   "org": "모여봐요 편집의 숲",
+   "url": "https://linkareer.com/activity/371389",
+   "deadline": "2027-03-15",
+   "location": "",
+   "pay": "",
+   "edu": "",
+   "student": true,
+   "content": true,
+   "first_seen": "2026-12-21"
   },
   {
    "id": "링커리어:371741",
@@ -4529,6 +4469,21 @@
    "student": false,
    "content": false,
    "first_seen": "2026-12-16"
+  },
+  {
+   "id": "링커리어:371445",
+   "source": "링커리어",
+   "type": "인턴",
+   "title": "[강남언니] 사업개발 인턴 (체험형)",
+   "org": "(주)힐링페이퍼",
+   "url": "https://linkareer.com/activity/371445",
+   "deadline": "2027-03-15",
+   "location": "",
+   "pay": "",
+   "edu": "",
+   "student": false,
+   "content": false,
+   "first_seen": "2026-12-21"
   },
   {
    "id": "링커리어:371711",
@@ -4769,6 +4724,21 @@
    "student": true,
    "content": false,
    "first_seen": "2026-12-17"
+  },
+  {
+   "id": "링커리어:370825",
+   "source": "링커리어",
+   "type": "공모전",
+   "title": "제3회 디오오케스트라 영아티스트 콩쿠르",
+   "org": "사단법인 디오오케스트라",
+   "url": "https://linkareer.com/activity/370825",
+   "deadline": "2027-03-16",
+   "location": "",
+   "pay": "",
+   "edu": "",
+   "student": true,
+   "content": false,
+   "first_seen": "2026-12-21"
   },
   {
    "id": "링커리어:371838",
@@ -5731,21 +5701,6 @@
    "first_seen": "2026-12-19"
   },
   {
-   "id": "링커리어:372073",
-   "source": "링커리어",
-   "type": "서포터즈",
-   "title": "[20대 소모임] 공부 NO! 서울 옛길 산책+인생샷+맛집 탐방 ☕",
-   "org": "서울, 역사를 걷다",
-   "url": "https://linkareer.com/activity/372073",
-   "deadline": "2027-03-18",
-   "location": "",
-   "pay": "",
-   "edu": "",
-   "student": true,
-   "content": false,
-   "first_seen": "2026-12-19"
-  },
-  {
    "id": "링커리어:372067",
    "source": "링커리어",
    "type": "서포터즈",
@@ -6091,6 +6046,21 @@
    "first_seen": "2026-12-19"
   },
   {
+   "id": "링커리어:372424",
+   "source": "링커리어",
+   "type": "대외활동",
+   "title": "옷 잘 못 입어도 괜찮아요! 스타일링 체험단 모집",
+   "org": "리쥬",
+   "url": "https://linkareer.com/activity/372424",
+   "deadline": "2027-03-20",
+   "location": "",
+   "pay": "",
+   "edu": "",
+   "student": true,
+   "content": false,
+   "first_seen": "2026-12-21"
+  },
+  {
    "id": "링커리어:371753",
    "source": "링커리어",
    "type": "서포터즈",
@@ -6151,6 +6121,21 @@
    "first_seen": "2026-12-17"
   },
   {
+   "id": "링커리어:370821",
+   "source": "링커리어",
+   "type": "공모전",
+   "title": "슈퍼스타K : 새로운 기적을 노래하라 공개 모집",
+   "org": "Mnet(CJ ENM)",
+   "url": "https://linkareer.com/activity/370821",
+   "deadline": "2027-03-31",
+   "location": "",
+   "pay": "",
+   "edu": "",
+   "student": true,
+   "content": false,
+   "first_seen": "2026-12-21"
+  },
+  {
    "id": "링커리어:371150",
    "source": "링커리어",
    "type": "공모전",
@@ -6196,19 +6181,34 @@
    "first_seen": "2026-12-17"
   },
   {
-   "id": "알바몬:120802938",
+   "id": "알바몬:120826605",
    "source": "알바몬",
    "type": "알바",
-   "title": "[청년통신] 콘텐츠 기획 PD 채용",
-   "org": "청년통신",
-   "url": "https://www.albamon.com/jobs/detail/120802938",
+   "title": "★시급14000★ 루이빈치과 동영상 편집자 모집 #6개월이상 근무가능자",
+   "org": "루이빈치과",
+   "url": "https://www.albamon.com/jobs/detail/120826605",
    "deadline": null,
-   "location": "광주 북구",
-   "pay": "월급 5,000,000 원",
+   "location": "서울 강남구",
+   "pay": "시급 14,000 원",
    "edu": "학력무관",
    "student": true,
    "content": true,
-   "first_seen": "2026-12-16"
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "알바몬:120595034",
+   "source": "알바몬",
+   "type": "알바",
+   "title": "콘텐츠 덕후 환영!!!! 영상팀 채용★기본250+인센티브대박★",
+   "org": "일월그룹",
+   "url": "https://www.albamon.com/jobs/detail/120595034",
+   "deadline": null,
+   "location": "경기도 파주시",
+   "pay": "연봉 36,000,000 원",
+   "edu": "학력무관",
+   "student": true,
+   "content": true,
+   "first_seen": "2026-12-21"
   },
   {
    "id": "알바몬:120795388",
@@ -6271,6 +6271,21 @@
    "first_seen": "2026-12-20"
   },
   {
+   "id": "알바몬:120802938",
+   "source": "알바몬",
+   "type": "알바",
+   "title": "[청년통신] 콘텐츠 기획 PD 채용",
+   "org": "청년통신",
+   "url": "https://www.albamon.com/jobs/detail/120802938",
+   "deadline": null,
+   "location": "광주 북구",
+   "pay": "월급 5,000,000 원",
+   "edu": "학력무관",
+   "student": true,
+   "content": true,
+   "first_seen": "2026-12-16"
+  },
+  {
    "id": "알바몬:120798755",
    "source": "알바몬",
    "type": "알바",
@@ -6301,21 +6316,6 @@
    "first_seen": "2026-12-18"
   },
   {
-   "id": "알바몬:120798752",
-   "source": "알바몬",
-   "type": "알바",
-   "title": "콘텐츠 덕후 환영!!!! 영상팀 채용★기본250+인센티브대박★",
-   "org": "일월그룹",
-   "url": "https://www.albamon.com/jobs/detail/120798752",
-   "deadline": null,
-   "location": "경기도 파주시",
-   "pay": "연봉 36,000,000 원",
-   "edu": "학력무관",
-   "student": true,
-   "content": true,
-   "first_seen": "2026-12-18"
-  },
-  {
    "id": "알바몬:120778345",
    "source": "알바몬",
    "type": "알바",
@@ -6329,21 +6329,6 @@
    "student": true,
    "content": true,
    "first_seen": "2026-12-15"
-  },
-  {
-   "id": "알바몬:120823356",
-   "source": "알바몬",
-   "type": "알바",
-   "title": "2030 숏폼 촬영 크리에이터 구인 (편집 아닙니다 편집 지원X)",
-   "org": "민생상생연구소",
-   "url": "https://www.albamon.com/jobs/detail/120823356",
-   "deadline": null,
-   "location": "서울.구리.하남.의정부.양주 등",
-   "pay": "건별 15,000 원",
-   "edu": "학력무관",
-   "student": true,
-   "content": true,
-   "first_seen": "2026-12-20"
   },
   {
    "id": "알바천국:148795756",
@@ -6511,19 +6496,34 @@
    "first_seen": "2026-12-20"
   },
   {
-   "id": "알바천국:148592439",
+   "id": "알바천국:148498633",
    "source": "알바천국",
    "type": "알바",
-   "title": "촬영스탭. 12월11일 문현BIFC 연말 파티 행사 일일스탭(영상,사진촬영)",
-   "org": "주식회사 케미캐스트",
-   "url": "https://www.alba.co.kr/job/Detail?adid=148592439",
+   "title": "[기본250+인센티브대박] 촬영,편집 좋아하면 지원하세요",
+   "org": "일월그룹",
+   "url": "https://www.alba.co.kr/job/Detail?adid=148498633",
    "deadline": null,
-   "location": "부산 남구",
-   "pay": "일급 100,000 원",
+   "location": "경기 파주시",
+   "pay": "연봉 30,000,000 원",
    "edu": "학력무관",
    "student": true,
    "content": true,
-   "first_seen": "2026-12-20"
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "알바천국:148764271",
+   "source": "알바천국",
+   "type": "알바",
+   "title": "[메가스터디교육] 동영상 강의 검수 및 업무 보조 (왕초보가능/평일알바)",
+   "org": "메가스터디교육 컨텐츠편집팀",
+   "url": "https://www.alba.co.kr/job/Detail?adid=148764271",
+   "deadline": null,
+   "location": "서울특별시 서초구",
+   "pay": "월급 2,236,300 원",
+   "edu": "학력무관",
+   "student": true,
+   "content": true,
+   "first_seen": "2026-12-21"
   },
   {
    "id": "알바천국:148762733",
@@ -6631,21 +6631,6 @@
    "first_seen": "2026-12-20"
   },
   {
-   "id": "알바천국:148591660",
-   "source": "알바천국",
-   "type": "알바",
-   "title": "인스타그램 콘텐츠 제작",
-   "org": "잇츠리스트",
-   "url": "https://www.alba.co.kr/job/Detail?adid=148591660",
-   "deadline": null,
-   "location": "",
-   "pay": "월급 300,000 원",
-   "edu": "학력무관",
-   "student": true,
-   "content": true,
-   "first_seen": "2026-12-20"
-  },
-  {
    "id": "알바천국:148737420",
    "source": "알바천국",
    "type": "알바",
@@ -6674,6 +6659,21 @@
    "student": true,
    "content": true,
    "first_seen": "2026-12-20"
+  },
+  {
+   "id": "알바천국:148631529",
+   "source": "알바천국",
+   "type": "알바",
+   "title": "[MBC충북/운전업무/촬영보조] 청주방송국 오디오맨 채용",
+   "org": "(주) 티오에스코리아",
+   "url": "https://www.alba.co.kr/job/Detail?adid=148631529",
+   "deadline": null,
+   "location": "충북 청주시",
+   "pay": "월급 2,364,860 원",
+   "edu": "학력무관",
+   "student": true,
+   "content": true,
+   "first_seen": "2026-12-21"
   }
  ]
 }
