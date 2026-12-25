@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T10:57+09:00",
+ "updated_at": "2026-12-26T01:56+09:00",
  "sources": {
   "사람인": {
    "ok": false,
@@ -11,85 +11,10 @@
   },
   "알바몬/알바천국": {
    "ok": true,
-   "count": 55
+   "count": 58
   }
  },
  "posts": [
-  {
-   "id": "링커리어:373298",
-   "source": "링커리어",
-   "type": "대외활동",
-   "title": "2027 GIANT BRAND AMBASSADOR 모집",
-   "org": "자이언트코리아",
-   "url": "https://linkareer.com/activity/373298",
-   "deadline": "2026-12-25",
-   "location": "",
-   "pay": "",
-   "edu": "",
-   "student": true,
-   "content": false,
-   "first_seen": "2026-12-24"
-  },
-  {
-   "id": "링커리어:372525",
-   "source": "링커리어",
-   "type": "대외활동",
-   "title": "성장 커뮤니티 슈크림마을 서포터즈 슈포터즈 10기 모집",
-   "org": "슈크림마을",
-   "url": "https://linkareer.com/activity/372525",
-   "deadline": "2026-12-25",
-   "location": "",
-   "pay": "",
-   "edu": "",
-   "student": true,
-   "content": false,
-   "first_seen": "2026-12-22"
-  },
-  {
-   "id": "링커리어:372672",
-   "source": "링커리어",
-   "type": "서포터즈",
-   "title": "❄️서울 대학생 문화생활 연합동아리 ’해찰‘ 3기 모집 ✧˖° ☃︎ ⋆｡˚",
-   "org": "해찰",
-   "url": "https://linkareer.com/activity/372672",
-   "deadline": "2026-12-25",
-   "location": "",
-   "pay": "",
-   "edu": "",
-   "student": true,
-   "content": false,
-   "first_seen": "2026-12-23"
-  },
-  {
-   "id": "링커리어:372540",
-   "source": "링커리어",
-   "type": "서포터즈",
-   "title": "벨류업(VALUE-UP) 신규 멤버 모집",
-   "org": "VALUE-UP",
-   "url": "https://linkareer.com/activity/372540",
-   "deadline": "2026-12-25",
-   "location": "",
-   "pay": "",
-   "edu": "",
-   "student": true,
-   "content": false,
-   "first_seen": "2026-12-22"
-  },
-  {
-   "id": "링커리어:372228",
-   "source": "링커리어",
-   "type": "공모전",
-   "title": "청년이음 | 서천 청년정책 아이디어 공모전",
-   "org": "서천군",
-   "url": "https://linkareer.com/activity/372228",
-   "deadline": "2026-12-25",
-   "location": "",
-   "pay": "",
-   "edu": "",
-   "student": true,
-   "content": false,
-   "first_seen": "2026-12-19"
-  },
   {
    "id": "링커리어:372809",
    "source": "링커리어",
@@ -271,6 +196,21 @@
    "first_seen": "2026-12-18"
   },
   {
+   "id": "알바몬:120907810",
+   "source": "알바몬",
+   "type": "알바",
+   "title": "[신입,비전공자 환영/여의도/촬영보조] 영상취재부 영상제작보조 4명 모집",
+   "org": "㈜크릭앤리버엔터테인먼트",
+   "url": "https://www.albamon.com/jobs/detail/120907810",
+   "deadline": "2026-12-27",
+   "location": "서울 영등포구",
+   "pay": "월급 2,236,300 원",
+   "edu": "학력무관",
+   "student": true,
+   "content": true,
+   "first_seen": "2026-12-26"
+  },
+  {
    "id": "링커리어:373460",
    "source": "링커리어",
    "type": "대외활동",
@@ -436,19 +376,19 @@
    "first_seen": "2026-12-23"
   },
   {
-   "id": "알바몬:120895009",
+   "id": "알바몬:120928391",
    "source": "알바몬",
    "type": "알바",
-   "title": "[반반차 가능/역세권] 교육기업 영상 편집 보조 채용",
-   "org": "구내식당 /프리미어프로",
-   "url": "https://www.albamon.com/jobs/detail/120895009",
+   "title": "[KBS/여의도] 뉴스프로그램 취재 현장 촬영보조 채용",
+   "org": "한국방송공사/KBS/여의도근무/본사근무/촬영보조",
+   "url": "https://www.albamon.com/jobs/detail/120928391",
    "deadline": "2026-12-28",
-   "location": "서울 금천구",
-   "pay": "월급 2,232,000 원",
+   "location": "서울 영등포구",
+   "pay": "월급 2,173,600 원",
    "edu": "학력무관",
    "student": true,
    "content": true,
-   "first_seen": "2026-12-23"
+   "first_seen": "2026-12-26"
   },
   {
    "id": "알바몬:120920336",
@@ -509,21 +449,6 @@
    "student": true,
    "content": true,
    "first_seen": "2026-12-23"
-  },
-  {
-   "id": "링커리어:372433",
-   "source": "링커리어",
-   "type": "대외활동",
-   "title": "해커스잡 SNS 서포터즈 2기",
-   "org": "챔프스터디",
-   "url": "https://linkareer.com/activity/372433",
-   "deadline": "2026-12-29",
-   "location": "",
-   "pay": "",
-   "edu": "",
-   "student": true,
-   "content": true,
-   "first_seen": "2026-12-21"
   },
   {
    "id": "링커리어:372989",
@@ -631,36 +556,6 @@
    "first_seen": "2026-12-25"
   },
   {
-   "id": "알바몬:120911531",
-   "source": "알바몬",
-   "type": "알바",
-   "title": "[DMC/커리어UP] MBC 엠빅뉴스팀 비디오그래퍼(영상편집) 채용",
-   "org": "MBC문화방송",
-   "url": "https://www.albamon.com/jobs/detail/120911531",
-   "deadline": "2026-12-29",
-   "location": "서울 마포구",
-   "pay": "월급 2,421,514 원",
-   "edu": "학력무관",
-   "student": true,
-   "content": true,
-   "first_seen": "2026-12-25"
-  },
-  {
-   "id": "알바몬:120911306",
-   "source": "알바몬",
-   "type": "알바",
-   "title": "[상암/합격률高] MBC 엠빅뉴스팀 영상편집 채용",
-   "org": "MBC문화방송",
-   "url": "https://www.albamon.com/jobs/detail/120911306",
-   "deadline": "2026-12-29",
-   "location": "서울 마포구",
-   "pay": "월급 2,406,900 원",
-   "edu": "학력무관",
-   "student": true,
-   "content": true,
-   "first_seen": "2026-12-25"
-  },
-  {
    "id": "알바천국:148895983",
    "source": "알바천국",
    "type": "알바",
@@ -689,6 +584,66 @@
    "student": true,
    "content": false,
    "first_seen": "2026-12-25"
+  },
+  {
+   "id": "링커리어:373483",
+   "source": "링커리어",
+   "type": "대외활동",
+   "title": "[굿네이버스] 내 전공으로 지구 반대편 문제까지 해결하자! ‘모두의 마을’ 6기 모집",
+   "org": "굿네이버스 경기동부사업본부",
+   "url": "https://linkareer.com/activity/373483",
+   "deadline": "2026-12-30",
+   "location": "",
+   "pay": "",
+   "edu": "",
+   "student": true,
+   "content": false,
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "링커리어:373481",
+   "source": "링커리어",
+   "type": "대외활동",
+   "title": "[굿네이버스] 새해 목표 달성을 위한 활동! 나만의 웰니스 루틴도 만들고 포트폴리오도 채우자! 'IMPACT MAKER' 10기 모집",
+   "org": "굿네이버스 경기동부사업본부",
+   "url": "https://linkareer.com/activity/373481",
+   "deadline": "2026-12-30",
+   "location": "",
+   "pay": "",
+   "edu": "",
+   "student": true,
+   "content": false,
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "링커리어:373478",
+   "source": "링커리어",
+   "type": "대외활동",
+   "title": "[굿네이버스] 환경문제, 이제 ‘스펙’으로 만들자 | 커리어 브랜딩 환경 캠페인 'Environmental Design' 25기 모집",
+   "org": "굿네이버스 경기동부사업본부",
+   "url": "https://linkareer.com/activity/373478",
+   "deadline": "2026-12-30",
+   "location": "",
+   "pay": "",
+   "edu": "",
+   "student": true,
+   "content": false,
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "링커리어:373476",
+   "source": "링커리어",
+   "type": "대외활동",
+   "title": "[굿네이버스] 2027년 첫 활동으로 딱! ㅣ SDGs PROJECT [ZERO] 25기 모집",
+   "org": "굿네이버스 경기동부사업본부",
+   "url": "https://linkareer.com/activity/373476",
+   "deadline": "2026-12-30",
+   "location": "",
+   "pay": "",
+   "edu": "",
+   "student": true,
+   "content": false,
+   "first_seen": "2026-12-26"
   },
   {
    "id": "링커리어:372823",
@@ -751,19 +706,19 @@
    "first_seen": "2026-12-22"
   },
   {
-   "id": "링커리어:373437",
+   "id": "링커리어:373678",
    "source": "링커리어",
    "type": "서포터즈",
    "title": "[일본어는 핑계고] 신입부원 모집!!",
    "org": "일본어는핑계고",
-   "url": "https://linkareer.com/activity/373437",
+   "url": "https://linkareer.com/activity/373678",
    "deadline": "2026-12-30",
    "location": "",
    "pay": "",
    "edu": "",
    "student": true,
    "content": false,
-   "first_seen": "2026-12-25"
+   "first_seen": "2026-12-26"
   },
   {
    "id": "링커리어:372722",
@@ -1306,21 +1261,6 @@
    "first_seen": "2026-12-25"
   },
   {
-   "id": "링커리어:372550",
-   "source": "링커리어",
-   "type": "서포터즈",
-   "title": "스타트업 대표 콘텐츠를 기획하고 만드는 뉴니콘스 크리에이터(기자단) 1기 모집 (~12/31)",
-   "org": "뉴니콘스",
-   "url": "https://linkareer.com/activity/372550",
-   "deadline": "2026-12-31",
-   "location": "",
-   "pay": "",
-   "edu": "",
-   "student": true,
-   "content": true,
-   "first_seen": "2026-12-22"
-  },
-  {
    "id": "링커리어:373398",
    "source": "링커리어",
    "type": "공모전",
@@ -1681,6 +1621,21 @@
    "first_seen": "2026-12-23"
   },
   {
+   "id": "링커리어:373484",
+   "source": "링커리어",
+   "type": "대외활동",
+   "title": "[굿네이버스] 나의 성향 파악부터 진짜 마케팅까지! 같이, 마케팅 4기 모집",
+   "org": "굿네이버스 경기동부사업본부",
+   "url": "https://linkareer.com/activity/373484",
+   "deadline": "2027-01-01",
+   "location": "",
+   "pay": "",
+   "edu": "",
+   "student": true,
+   "content": true,
+   "first_seen": "2026-12-26"
+  },
+  {
    "id": "링커리어:373444",
    "source": "링커리어",
    "type": "공모전",
@@ -1844,21 +1799,6 @@
    "student": true,
    "content": false,
    "first_seen": "2026-12-22"
-  },
-  {
-   "id": "링커리어:372420",
-   "source": "링커리어",
-   "type": "대외활동",
-   "title": "[십시일밥] 2027년 식품사업팀 신입 사무국원 모집 (~01.03 마감)",
-   "org": "십시일밥",
-   "url": "https://linkareer.com/activity/372420",
-   "deadline": "2027-01-03",
-   "location": "",
-   "pay": "",
-   "edu": "",
-   "student": true,
-   "content": false,
-   "first_seen": "2026-12-21"
   },
   {
    "id": "링커리어:372598",
@@ -2371,6 +2311,36 @@
    "first_seen": "2026-12-24"
   },
   {
+   "id": "알바몬:120936423",
+   "source": "알바몬",
+   "type": "알바",
+   "title": "[MBC/신입가능] 보도제작팀 100분토론 AD(영상편집/조연출) 채용",
+   "org": "MBC문화방송",
+   "url": "https://www.albamon.com/jobs/detail/120936423",
+   "deadline": "2027-01-05",
+   "location": "서울 마포구",
+   "pay": "월급 2,838,900 원",
+   "edu": "대학(2,3년제) 졸업 이상",
+   "student": false,
+   "content": true,
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "알바몬:120936111",
+   "source": "알바몬",
+   "type": "알바",
+   "title": "MBC 보도제작팀 100분토론 AD(영상편집/조연출)채용[DMC/신입O]",
+   "org": "MBC문화방송",
+   "url": "https://www.albamon.com/jobs/detail/120936111",
+   "deadline": "2027-01-05",
+   "location": "서울 마포구",
+   "pay": "월급 2,838,900 원",
+   "edu": "대학(2,3년제) 졸업 이상",
+   "student": false,
+   "content": true,
+   "first_seen": "2026-12-26"
+  },
+  {
    "id": "알바천국:148884790",
    "source": "알바천국",
    "type": "알바",
@@ -2624,21 +2594,6 @@
    "student": false,
    "content": false,
    "first_seen": "2026-12-24"
-  },
-  {
-   "id": "알바몬:120837955",
-   "source": "알바몬",
-   "type": "알바",
-   "title": "[CBS 본사] 보도국 디지털뉴스부 영상편집 및 촬영 PD 채용",
-   "org": "㈜엑스퍼트",
-   "url": "https://www.albamon.com/jobs/detail/120837955",
-   "deadline": "2027-01-07",
-   "location": "서울 양천구",
-   "pay": "연봉 32,000,000 원",
-   "edu": "학력무관",
-   "student": true,
-   "content": true,
-   "first_seen": "2026-12-22"
   },
   {
    "id": "링커리어:373477",
@@ -2999,6 +2954,21 @@
    "student": true,
    "content": false,
    "first_seen": "2026-12-17"
+  },
+  {
+   "id": "링커리어:371727",
+   "source": "링커리어",
+   "type": "공모전",
+   "title": "제 1회 에임무비 AI 영화 공모전",
+   "org": "에임무비",
+   "url": "https://linkareer.com/activity/371727",
+   "deadline": "2027-01-10",
+   "location": "",
+   "pay": "",
+   "edu": "",
+   "student": true,
+   "content": false,
+   "first_seen": "2026-12-26"
   },
   {
    "id": "링커리어:373653",
@@ -4636,21 +4606,6 @@
    "first_seen": "2026-12-22"
   },
   {
-   "id": "링커리어:372424",
-   "source": "링커리어",
-   "type": "대외활동",
-   "title": "옷 잘 못 입어도 괜찮아요! 스타일링 체험단 모집",
-   "org": "리쥬",
-   "url": "https://linkareer.com/activity/372424",
-   "deadline": "2027-03-20",
-   "location": "",
-   "pay": "",
-   "edu": "",
-   "student": true,
-   "content": false,
-   "first_seen": "2026-12-21"
-  },
-  {
    "id": "링커리어:372994",
    "source": "링커리어",
    "type": "서포터즈",
@@ -4664,6 +4619,21 @@
    "student": true,
    "content": false,
    "first_seen": "2026-12-23"
+  },
+  {
+   "id": "링커리어:372425",
+   "source": "링커리어",
+   "type": "서포터즈",
+   "title": "일본어 왕초보 환영! 일본어 회화 동아리 [와이와이] 신입 부원 모집",
+   "org": "와이와이 일본어 회화 동아리",
+   "url": "https://linkareer.com/activity/372425",
+   "deadline": "2027-03-20",
+   "location": "",
+   "pay": "",
+   "edu": "",
+   "student": true,
+   "content": false,
+   "first_seen": "2026-12-26"
   },
   {
    "id": "링커리어:372603",
@@ -5024,6 +4994,36 @@
    "student": true,
    "content": false,
    "first_seen": "2026-12-22"
+  },
+  {
+   "id": "링커리어:372428",
+   "source": "링커리어",
+   "type": "서포터즈",
+   "title": "작은 마음을 모아 함께 나누는 봉사동아리 '마음 반경' 신입 부원 모집",
+   "org": "마음 반경 봉사동아리",
+   "url": "https://linkareer.com/activity/372428",
+   "deadline": "2027-03-21",
+   "location": "",
+   "pay": "",
+   "edu": "",
+   "student": true,
+   "content": false,
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "링커리어:372427",
+   "source": "링커리어",
+   "type": "서포터즈",
+   "title": "일본어 동아리 [일어남] 신입 부원 모집",
+   "org": "일어남",
+   "url": "https://linkareer.com/activity/372427",
+   "deadline": "2027-03-21",
+   "location": "",
+   "pay": "",
+   "edu": "",
+   "student": true,
+   "content": false,
+   "first_seen": "2026-12-26"
   },
   {
    "id": "링커리어:372950",
@@ -6241,6 +6241,36 @@
    "first_seen": "2026-12-24"
   },
   {
+   "id": "알바몬:120907234",
+   "source": "알바몬",
+   "type": "알바",
+   "title": "[월250-400만/유튜브편집] 영상촬영, 편집자 ★★급구★★",
+   "org": "일월그룹",
+   "url": "https://www.albamon.com/jobs/detail/120907234",
+   "deadline": null,
+   "location": "경기도 파주시",
+   "pay": "연봉 36,000,000 원",
+   "edu": "학력무관",
+   "student": true,
+   "content": true,
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "알바몬:120907232",
+   "source": "알바몬",
+   "type": "알바",
+   "title": "★기본250+인센티브★빵터치는 회사에서 조회수 터지는 영상 만들어볼 사람",
+   "org": "일월그룹",
+   "url": "https://www.albamon.com/jobs/detail/120907232",
+   "deadline": null,
+   "location": "경기도 파주시",
+   "pay": "연봉 36,000,000 원",
+   "edu": "학력무관",
+   "student": true,
+   "content": true,
+   "first_seen": "2026-12-26"
+  },
+  {
    "id": "알바몬:120907070",
    "source": "알바몬",
    "type": "알바",
@@ -6271,36 +6301,6 @@
    "first_seen": "2026-12-24"
   },
   {
-   "id": "알바몬:120907068",
-   "source": "알바몬",
-   "type": "알바",
-   "title": "★기본250+인센티브★빵터치는 회사에서 조회수 터지는 영상 만들어볼 사람",
-   "org": "일월그룹",
-   "url": "https://www.albamon.com/jobs/detail/120907068",
-   "deadline": null,
-   "location": "경기도 파주시",
-   "pay": "연봉 36,000,000 원",
-   "edu": "학력무관",
-   "student": true,
-   "content": true,
-   "first_seen": "2026-12-24"
-  },
-  {
-   "id": "알바몬:120900003",
-   "source": "알바몬",
-   "type": "알바",
-   "title": "쇼츠 광고 영상 편집 기획 마케팅",
-   "org": "유연",
-   "url": "https://www.albamon.com/jobs/detail/120900003",
-   "deadline": null,
-   "location": "인천 검단구",
-   "pay": "월급 1,300,000 원",
-   "edu": "학력무관",
-   "student": true,
-   "content": true,
-   "first_seen": "2026-12-23"
-  },
-  {
    "id": "알바몬:120916632",
    "source": "알바몬",
    "type": "알바",
@@ -6316,6 +6316,21 @@
    "first_seen": "2026-12-24"
   },
   {
+   "id": "알바몬:120900695",
+   "source": "알바몬",
+   "type": "알바",
+   "title": "[메가스터디] MEXX학원 촬영 및 컨텐츠제작 직원 채용",
+   "org": "메가스터디교육㈜",
+   "url": "https://www.albamon.com/jobs/detail/120900695",
+   "deadline": null,
+   "location": "서울 강남구",
+   "pay": "월급 2,403,000 원",
+   "edu": "학력무관",
+   "student": true,
+   "content": true,
+   "first_seen": "2026-12-26"
+  },
+  {
    "id": "알바몬:120896549",
    "source": "알바몬",
    "type": "알바",
@@ -6329,6 +6344,21 @@
    "student": true,
    "content": true,
    "first_seen": "2026-12-25"
+  },
+  {
+   "id": "알바몬:120889732",
+   "source": "알바몬",
+   "type": "알바",
+   "title": "인터넷 강의 영상 편집 작업 (과목 : 국어)",
+   "org": "유현진국어연구소",
+   "url": "https://www.albamon.com/jobs/detail/120889732",
+   "deadline": null,
+   "location": "서울 양천구",
+   "pay": "시급 12,000 원",
+   "edu": "대학(4년제) 졸업 이상",
+   "student": false,
+   "content": true,
+   "first_seen": "2026-12-26"
   },
   {
    "id": "알바천국:148795756",
@@ -6481,21 +6511,6 @@
    "first_seen": "2026-12-23"
   },
   {
-   "id": "알바천국:148844090",
-   "source": "알바천국",
-   "type": "알바",
-   "title": "[평일] LG유플러스 콘텐츠 관련 업무 (사무보조, 초보가능)",
-   "org": "(주)미디어로그",
-   "url": "https://www.alba.co.kr/job/Detail?adid=148844090",
-   "deadline": null,
-   "location": "경기 안양시",
-   "pay": "월급 2,300,000 원",
-   "edu": "학력무관",
-   "student": true,
-   "content": true,
-   "first_seen": "2026-12-23"
-  },
-  {
    "id": "알바천국:148822916",
    "source": "알바천국",
    "type": "알바",
@@ -6556,21 +6571,6 @@
    "first_seen": "2026-12-23"
   },
   {
-   "id": "알바천국:148899519",
-   "source": "알바천국",
-   "type": "알바",
-   "title": "[교육비지원/자격증취득] AI콘텐츠제작/실내(건축)디자인/컴활/전산회계,세무",
-   "org": "부경인재개발교육원",
-   "url": "https://www.alba.co.kr/job/Detail?adid=148899519",
-   "deadline": null,
-   "location": "",
-   "pay": "",
-   "edu": "학력무관",
-   "student": true,
-   "content": true,
-   "first_seen": "2026-12-25"
-  },
-  {
    "id": "알바천국:148871016",
    "source": "알바천국",
    "type": "알바",
@@ -6601,21 +6601,6 @@
    "first_seen": "2026-12-23"
   },
   {
-   "id": "알바천국:148834605",
-   "source": "알바천국",
-   "type": "알바",
-   "title": "평생교육콘텐츠 - 사무직 구인(초보가능)",
-   "org": "티에스멘토",
-   "url": "https://www.alba.co.kr/job/Detail?adid=148834605",
-   "deadline": null,
-   "location": "서울 성동구",
-   "pay": "연봉 30,000,000 원",
-   "edu": "고등학교 졸업 이상",
-   "student": true,
-   "content": true,
-   "first_seen": "2026-12-23"
-  },
-  {
    "id": "알바천국:148809025",
    "source": "알바천국",
    "type": "알바",
@@ -6629,6 +6614,21 @@
    "student": true,
    "content": true,
    "first_seen": "2026-12-23"
+  },
+  {
+   "id": "알바천국:148863677",
+   "source": "알바천국",
+   "type": "알바",
+   "title": "장,단기알바 [SNS,블로그관리/디자인/복사/출력/제본 각0명] 평일/주말",
+   "org": "혜천문화사",
+   "url": "https://www.alba.co.kr/job/Detail?adid=148863677",
+   "deadline": null,
+   "location": "대전 유성구",
+   "pay": "시급 11,000 원",
+   "edu": "학력무관",
+   "student": true,
+   "content": true,
+   "first_seen": "2026-12-26"
   }
  ]
 }
