@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T01:56+09:00",
+ "updated_at": "2026-12-26T10:53+09:00",
  "sources": {
   "사람인": {
    "ok": false,
@@ -346,19 +346,19 @@
    "first_seen": "2026-12-24"
   },
   {
-   "id": "알바몬:120928340",
+   "id": "알바몬:120928391",
    "source": "알바몬",
    "type": "알바",
-   "title": "[KBS/여의도] 프로그램 취재 및 촬영 보조 / 현장 보조(신입가능)",
+   "title": "[KBS/여의도] 뉴스프로그램 취재 현장 촬영보조 채용",
    "org": "한국방송공사/KBS/여의도근무/본사근무/촬영보조",
-   "url": "https://www.albamon.com/jobs/detail/120928340",
+   "url": "https://www.albamon.com/jobs/detail/120928391",
    "deadline": "2026-12-28",
    "location": "서울 영등포구",
    "pay": "월급 2,173,600 원",
    "edu": "학력무관",
    "student": true,
    "content": true,
-   "first_seen": "2026-12-25"
+   "first_seen": "2026-12-26"
   },
   {
    "id": "알바몬:120898117",
@@ -376,19 +376,19 @@
    "first_seen": "2026-12-23"
   },
   {
-   "id": "알바몬:120928391",
+   "id": "알바몬:120928340",
    "source": "알바몬",
    "type": "알바",
-   "title": "[KBS/여의도] 뉴스프로그램 취재 현장 촬영보조 채용",
+   "title": "[KBS/여의도] 프로그램 취재 및 촬영 보조 / 현장 보조(신입가능)",
    "org": "한국방송공사/KBS/여의도근무/본사근무/촬영보조",
-   "url": "https://www.albamon.com/jobs/detail/120928391",
+   "url": "https://www.albamon.com/jobs/detail/120928340",
    "deadline": "2026-12-28",
    "location": "서울 영등포구",
    "pay": "월급 2,173,600 원",
    "edu": "학력무관",
    "student": true,
    "content": true,
-   "first_seen": "2026-12-26"
+   "first_seen": "2026-12-25"
   },
   {
    "id": "알바몬:120920336",
@@ -1561,36 +1561,6 @@
    "first_seen": "2026-12-23"
   },
   {
-   "id": "알바몬:120929222",
-   "source": "알바몬",
-   "type": "알바",
-   "title": "[MBN] 콘텐츠유통보조 채용 (방송송출/유통보조/신입가능/전공무관)",
-   "org": "매일방송(MBN)",
-   "url": "https://www.albamon.com/jobs/detail/120929222",
-   "deadline": "2026-12-31",
-   "location": "서울 중구",
-   "pay": "월급 2,220,000 원",
-   "edu": "학력무관",
-   "student": true,
-   "content": true,
-   "first_seen": "2026-12-25"
-  },
-  {
-   "id": "알바몬:120929127",
-   "source": "알바몬",
-   "type": "알바",
-   "title": "[MBN] 유튜브편집 채용 (디지털뉴스/영상편집/라이브스트리밍/클립)",
-   "org": "매일방송(MBN)",
-   "url": "https://www.albamon.com/jobs/detail/120929127",
-   "deadline": "2026-12-31",
-   "location": "서울 중구",
-   "pay": "월급 2,220,000 원",
-   "edu": "학력무관",
-   "student": true,
-   "content": true,
-   "first_seen": "2026-12-25"
-  },
-  {
    "id": "알바몬:120921461",
    "source": "알바몬",
    "type": "알바",
@@ -2341,6 +2311,21 @@
    "first_seen": "2026-12-26"
   },
   {
+   "id": "알바몬:120935922",
+   "source": "알바몬",
+   "type": "알바",
+   "title": "편집자 모집하고 있어요! 쇼츠 편집자 공고(초보O/재택근무/신속지급)",
+   "org": "호울림",
+   "url": "https://www.albamon.com/jobs/detail/120935922",
+   "deadline": "2027-01-05",
+   "location": "",
+   "pay": "건별 11,000 원",
+   "edu": "학력무관",
+   "student": true,
+   "content": true,
+   "first_seen": "2026-12-26"
+  },
+  {
    "id": "알바천국:148884790",
    "source": "알바천국",
    "type": "알바",
@@ -2804,6 +2789,36 @@
    "student": false,
    "content": false,
    "first_seen": "2026-12-25"
+  },
+  {
+   "id": "알바몬:120931521",
+   "source": "알바몬",
+   "type": "알바",
+   "title": "[MBN] 콘텐츠유통보조 채용 (방송송출/유통보조/신입가능/전공무관)",
+   "org": "매일방송(MBN)",
+   "url": "https://www.albamon.com/jobs/detail/120931521",
+   "deadline": "2027-01-08",
+   "location": "서울 중구",
+   "pay": "월급 2,220,000 원",
+   "edu": "학력무관",
+   "student": true,
+   "content": true,
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "알바몬:120931500",
+   "source": "알바몬",
+   "type": "알바",
+   "title": "[MBN] 유튜브편집 채용 (디지털뉴스/영상편집/라이브스트리밍/클립)",
+   "org": "매일방송(MBN)",
+   "url": "https://www.albamon.com/jobs/detail/120931500",
+   "deadline": "2027-01-08",
+   "location": "서울 중구",
+   "pay": "월급 2,220,000 원",
+   "edu": "학력무관",
+   "student": true,
+   "content": true,
+   "first_seen": "2026-12-26"
   },
   {
    "id": "링커리어:373666",
@@ -6614,21 +6629,6 @@
    "student": true,
    "content": true,
    "first_seen": "2026-12-23"
-  },
-  {
-   "id": "알바천국:148863677",
-   "source": "알바천국",
-   "type": "알바",
-   "title": "장,단기알바 [SNS,블로그관리/디자인/복사/출력/제본 각0명] 평일/주말",
-   "org": "혜천문화사",
-   "url": "https://www.alba.co.kr/job/Detail?adid=148863677",
-   "deadline": null,
-   "location": "대전 유성구",
-   "pay": "시급 11,000 원",
-   "edu": "학력무관",
-   "student": true,
-   "content": true,
-   "first_seen": "2026-12-26"
   }
  ]
 }
