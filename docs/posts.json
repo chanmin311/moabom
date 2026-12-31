@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T02:23+09:00",
+ "updated_at": "2026-12-31T11:03+09:00",
  "sources": {
   "사람인": {
    "ok": false,
@@ -11,7 +11,7 @@
   },
   "알바몬/알바천국": {
    "ok": true,
-   "count": 55
+   "count": 56
   }
  },
  "posts": [
@@ -196,21 +196,6 @@
    "first_seen": "2026-12-23"
   },
   {
-   "id": "링커리어:373905",
-   "source": "링커리어",
-   "type": "인턴",
-   "title": "[딜로이트 안진회계법인] 세무자문부문 JSG 인턴직",
-   "org": "Deloitte 안진회계법인",
-   "url": "https://linkareer.com/activity/373905",
-   "deadline": "2026-12-31",
-   "location": "",
-   "pay": "",
-   "edu": "",
-   "student": false,
-   "content": false,
-   "first_seen": "2026-12-29"
-  },
-  {
    "id": "알바천국:148826250",
    "source": "알바천국",
    "type": "알바",
@@ -391,21 +376,6 @@
    "first_seen": "2026-12-29"
   },
   {
-   "id": "링커리어:373648",
-   "source": "링커리어",
-   "type": "대외활동",
-   "title": "[전공강연 교육봉사] 위메이저(wemajor) 27_겨울 기수 추가 모집",
-   "org": "위메이저",
-   "url": "https://linkareer.com/activity/373648",
-   "deadline": "2027-01-04",
-   "location": "",
-   "pay": "",
-   "edu": "",
-   "student": true,
-   "content": false,
-   "first_seen": "2026-12-25"
-  },
-  {
    "id": "링커리어:374256",
    "source": "링커리어",
    "type": "공모전",
@@ -496,21 +466,6 @@
    "first_seen": "2026-12-29"
   },
   {
-   "id": "알바몬:120987799",
-   "source": "알바몬",
-   "type": "알바",
-   "title": "[도룡동/급구] 대전MBC 뉴스PD(영상편집) 직원 채용",
-   "org": "대전MBC",
-   "url": "https://www.albamon.com/jobs/detail/120987799",
-   "deadline": "2027-01-04",
-   "location": "대전 유성구",
-   "pay": "월급 2,375,800 원",
-   "edu": "학력무관",
-   "student": true,
-   "content": true,
-   "first_seen": "2026-12-30"
-  },
-  {
    "id": "알바몬:120982767",
    "source": "알바몬",
    "type": "알바",
@@ -520,6 +475,21 @@
    "deadline": "2027-01-04",
    "location": "서울 금천구",
    "pay": "월급 2,232,000 원",
+   "edu": "학력무관",
+   "student": true,
+   "content": true,
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "알바몬:120987799",
+   "source": "알바몬",
+   "type": "알바",
+   "title": "[도룡동/급구] 대전MBC 뉴스PD(영상편집) 직원 채용",
+   "org": "대전MBC",
+   "url": "https://www.albamon.com/jobs/detail/120987799",
+   "deadline": "2027-01-04",
+   "location": "대전 유성구",
+   "pay": "월급 2,375,800 원",
    "edu": "학력무관",
    "student": true,
    "content": true,
@@ -749,21 +719,6 @@
    "student": false,
    "content": false,
    "first_seen": "2026-12-29"
-  },
-  {
-   "id": "알바몬:120985126",
-   "source": "알바몬",
-   "type": "알바",
-   "title": "[DMC/신입환영] MBC 시사/교양/예능 촬영 보조 다수 채용",
-   "org": "MBC문화방송",
-   "url": "https://www.albamon.com/jobs/detail/120985126",
-   "deadline": "2027-01-05",
-   "location": "서울 마포구",
-   "pay": "월급 2,156,900 원",
-   "edu": "학력무관",
-   "student": true,
-   "content": true,
-   "first_seen": "2026-12-30"
   },
   {
    "id": "알바몬:120984357",
@@ -1021,19 +976,19 @@
    "first_seen": "2026-12-30"
   },
   {
-   "id": "링커리어:374461",
+   "id": "링커리어:374757",
    "source": "링커리어",
    "type": "대외활동",
    "title": "[~1/7] RESAT 콘텐츠 마케팅 챌린지 1기",
    "org": "오픈놀",
-   "url": "https://linkareer.com/activity/374461",
+   "url": "https://linkareer.com/activity/374757",
    "deadline": "2027-01-07",
    "location": "",
    "pay": "",
    "edu": "",
    "student": true,
    "content": true,
-   "first_seen": "2026-12-30"
+   "first_seen": "2026-12-31"
   },
   {
    "id": "링커리어:374246",
@@ -1153,6 +1108,21 @@
    "edu": "학력무관",
    "student": true,
    "content": true,
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "링커리어:374428",
+   "source": "링커리어",
+   "type": "대외활동",
+   "title": "[(주)코스알엑스] COSRX 가나디 팝업 체험단 모집",
+   "org": "(주)코스알엑스",
+   "url": "https://linkareer.com/activity/374428",
+   "deadline": "2027-01-08",
+   "location": "",
+   "pay": "",
+   "edu": "",
+   "student": true,
+   "content": false,
    "first_seen": "2026-12-31"
   },
   {
@@ -1321,6 +1291,21 @@
    "first_seen": "2026-12-29"
   },
   {
+   "id": "링커리어:374762",
+   "source": "링커리어",
+   "type": "대외활동",
+   "title": "[충북청주FC] 대학생 서포터즈 블루드리머즈 5기 모집",
+   "org": "충북청주FC",
+   "url": "https://linkareer.com/activity/374762",
+   "deadline": "2027-01-09",
+   "location": "",
+   "pay": "",
+   "edu": "",
+   "student": true,
+   "content": false,
+   "first_seen": "2026-12-31"
+  },
+  {
    "id": "링커리어:373708",
    "source": "링커리어",
    "type": "대외활동",
@@ -1379,6 +1364,21 @@
    "student": true,
    "content": false,
    "first_seen": "2026-12-29"
+  },
+  {
+   "id": "링커리어:374736",
+   "source": "링커리어",
+   "type": "인턴",
+   "title": "[한국요꼬가와전기] 2026 신입/채용전환형 인턴 모집",
+   "org": "한국요꼬가와전기",
+   "url": "https://linkareer.com/activity/374736",
+   "deadline": "2027-01-09",
+   "location": "",
+   "pay": "",
+   "edu": "",
+   "student": false,
+   "content": false,
+   "first_seen": "2026-12-31"
   },
   {
    "id": "링커리어:374622",
@@ -1546,34 +1546,19 @@
    "first_seen": "2026-12-29"
   },
   {
-   "id": "링커리어:373666",
+   "id": "링커리어:374727",
    "source": "링커리어",
-   "type": "대외활동",
-   "title": "4주 마케팅 인턴으로 포폴 끝내는 '더마케터스 3기' 모집",
-   "org": "커리어샌드박스",
-   "url": "https://linkareer.com/activity/373666",
-   "deadline": "2027-01-10",
-   "location": "",
-   "pay": "",
-   "edu": "",
-   "student": true,
-   "content": true,
-   "first_seen": "2026-12-25"
-  },
-  {
-   "id": "링커리어:373616",
-   "source": "링커리어",
-   "type": "대외활동",
-   "title": "[9일 부트캠프] 메타 광고 실집행부터 포트폴리오 완성까지! '메타광고나인 2기' 모집!",
-   "org": "커리어샌드박스",
-   "url": "https://linkareer.com/activity/373616",
+   "type": "서포터즈",
+   "title": "취향이 통하는 친구들과 함께 놀 사람? 오야츠 (OYATSU) 4기 모집",
+   "org": "오야츠",
+   "url": "https://linkareer.com/activity/374727",
    "deadline": "2027-01-10",
    "location": "",
    "pay": "",
    "edu": "",
    "student": true,
    "content": false,
-   "first_seen": "2026-12-25"
+   "first_seen": "2026-12-31"
   },
   {
    "id": "링커리어:374524",
@@ -1906,21 +1891,6 @@
    "first_seen": "2026-12-29"
   },
   {
-   "id": "링커리어:373916",
-   "source": "링커리어",
-   "type": "인턴",
-   "title": "[네이버웹툰] 퍼포먼스 마케팅 크리에이티브 (체험형 인턴)",
-   "org": "네이버웹툰",
-   "url": "https://linkareer.com/activity/373916",
-   "deadline": "2027-01-10",
-   "location": "",
-   "pay": "",
-   "edu": "",
-   "student": false,
-   "content": true,
-   "first_seen": "2026-12-29"
-  },
-  {
    "id": "링커리어:374366",
    "source": "링커리어",
    "type": "대외활동",
@@ -2146,6 +2116,21 @@
    "first_seen": "2026-12-31"
   },
   {
+   "id": "링커리어:374760",
+   "source": "링커리어",
+   "type": "인턴",
+   "title": "[SK에코플랜트 머티리얼즈] 경영지원팀 인턴사원 선발",
+   "org": "에스케이에코플랜트",
+   "url": "https://linkareer.com/activity/374760",
+   "deadline": "2027-01-12",
+   "location": "",
+   "pay": "",
+   "edu": "",
+   "student": false,
+   "content": false,
+   "first_seen": "2026-12-31"
+  },
+  {
    "id": "링커리어:374547",
    "source": "링커리어",
    "type": "인턴",
@@ -2341,6 +2326,21 @@
    "first_seen": "2026-12-24"
   },
   {
+   "id": "링커리어:374766",
+   "source": "링커리어",
+   "type": "인턴",
+   "title": "[중앙일보] 폴인팀 영상 제작 및 B2B 행사 지원 인턴 채용",
+   "org": "중앙일보",
+   "url": "https://linkareer.com/activity/374766",
+   "deadline": "2027-01-13",
+   "location": "",
+   "pay": "",
+   "edu": "",
+   "student": false,
+   "content": true,
+   "first_seen": "2026-12-31"
+  },
+  {
    "id": "링커리어:374684",
    "source": "링커리어",
    "type": "인턴",
@@ -2459,6 +2459,21 @@
    "student": true,
    "content": false,
    "first_seen": "2026-12-23"
+  },
+  {
+   "id": "링커리어:374758",
+   "source": "링커리어",
+   "type": "인턴",
+   "title": "감염병 연구 전문인력 양성과정 인턴 모집",
+   "org": "한국파스퇴르연구소",
+   "url": "https://linkareer.com/activity/374758",
+   "deadline": "2027-01-14",
+   "location": "",
+   "pay": "",
+   "edu": "",
+   "student": false,
+   "content": false,
+   "first_seen": "2026-12-31"
   },
   {
    "id": "링커리어:374667",
@@ -2654,21 +2669,6 @@
    "student": false,
    "content": false,
    "first_seen": "2026-12-30"
-  },
-  {
-   "id": "링커리어:373967",
-   "source": "링커리어",
-   "type": "인턴",
-   "title": "[ADO House] AI 엔지니어링 인턴 (AI 에이전트 시스템 및 지속적 학습)",
-   "org": "에이디오하우스",
-   "url": "https://linkareer.com/activity/373967",
-   "deadline": "2027-01-15",
-   "location": "",
-   "pay": "",
-   "edu": "",
-   "student": false,
-   "content": false,
-   "first_seen": "2026-12-29"
   },
   {
    "id": "알바몬:120981714",
@@ -2971,6 +2971,21 @@
    "first_seen": "2026-12-31"
   },
   {
+   "id": "알바몬:120980294",
+   "source": "알바몬",
+   "type": "알바",
+   "title": "온라인 콘텐츠 마케터/마케팅 모집 (유튜브/SNS 관리)",
+   "org": "㈜우진물류",
+   "url": "https://www.albamon.com/jobs/detail/120980294",
+   "deadline": "2027-01-18",
+   "location": "경기 광명시",
+   "pay": "월급 2,400,000 원",
+   "edu": "학력무관",
+   "student": true,
+   "content": true,
+   "first_seen": "2026-12-31"
+  },
+  {
    "id": "링커리어:374408",
    "source": "링커리어",
    "type": "대외활동",
@@ -3179,6 +3194,21 @@
    "student": true,
    "content": false,
    "first_seen": "2026-12-29"
+  },
+  {
+   "id": "링커리어:374764",
+   "source": "링커리어",
+   "type": "대외활동",
+   "title": "[포천시청] 2027년 제6기 포천시 청년정책 서포터즈 모집",
+   "org": "포천시청",
+   "url": "https://linkareer.com/activity/374764",
+   "deadline": "2027-01-22",
+   "location": "",
+   "pay": "",
+   "edu": "",
+   "student": true,
+   "content": false,
+   "first_seen": "2026-12-31"
   },
   {
    "id": "링커리어:374669",
@@ -4321,21 +4351,6 @@
    "first_seen": "2026-12-31"
   },
   {
-   "id": "링커리어:373647",
-   "source": "링커리어",
-   "type": "대외활동",
-   "title": "6기 27 동계 제주 힐링봉사캠프",
-   "org": "미래희망복지회, 늘푸른사회적협동조합",
-   "url": "https://linkareer.com/activity/373647",
-   "deadline": "2027-03-25",
-   "location": "",
-   "pay": "",
-   "edu": "",
-   "student": true,
-   "content": false,
-   "first_seen": "2026-12-25"
-  },
-  {
    "id": "링커리어:374594",
    "source": "링커리어",
    "type": "대외활동",
@@ -4642,66 +4657,6 @@
    "title": "[마케팅] 독일 Media Relations 채용연계형 인턴사원 모집",
    "org": "주식회사 에이피알",
    "url": "https://linkareer.com/activity/374024",
-   "deadline": "2027-03-28",
-   "location": "",
-   "pay": "",
-   "edu": "",
-   "student": false,
-   "content": true,
-   "first_seen": "2026-12-29"
-  },
-  {
-   "id": "링커리어:374015",
-   "source": "링커리어",
-   "type": "인턴",
-   "title": "[ANUA] 러시아/CIS 인플루언서 마케팅 단기 인턴",
-   "org": "주식회사 더파운더즈",
-   "url": "https://linkareer.com/activity/374015",
-   "deadline": "2027-03-28",
-   "location": "",
-   "pay": "",
-   "edu": "",
-   "student": false,
-   "content": true,
-   "first_seen": "2026-12-29"
-  },
-  {
-   "id": "링커리어:373985",
-   "source": "링커리어",
-   "type": "인턴",
-   "title": "[네오위즈] [DARELARK Studio] QA담당자 (인턴)",
-   "org": "네오위즈",
-   "url": "https://linkareer.com/activity/373985",
-   "deadline": "2027-03-28",
-   "location": "",
-   "pay": "",
-   "edu": "",
-   "student": false,
-   "content": false,
-   "first_seen": "2026-12-29"
-  },
-  {
-   "id": "링커리어:373956",
-   "source": "링커리어",
-   "type": "인턴",
-   "title": "[인턴 모집] 콘텐츠 마케팅 매니저를 찾습니다!",
-   "org": "트레져러",
-   "url": "https://linkareer.com/activity/373956",
-   "deadline": "2027-03-28",
-   "location": "",
-   "pay": "",
-   "edu": "",
-   "student": false,
-   "content": true,
-   "first_seen": "2026-12-29"
-  },
-  {
-   "id": "링커리어:373894",
-   "source": "링커리어",
-   "type": "인턴",
-   "title": "[마케팅] 메디큐브 이탈리아 인플루언서 마케팅(PR) 채용연계형 인턴사원 모집",
-   "org": "주식회사 에이피알",
-   "url": "https://linkareer.com/activity/373894",
    "deadline": "2027-03-28",
    "location": "",
    "pay": "",
@@ -5401,36 +5356,6 @@
    "first_seen": "2026-12-30"
   },
   {
-   "id": "링커리어:373895",
-   "source": "링커리어",
-   "type": "인턴",
-   "title": "[미국인턴/미시간·켄터키] 태양금속 미국법인 HR·SCM·물류 자재계획 인턴 채용",
-   "org": "TMC-NA Taeyang Metal North America LLC (태양금속)",
-   "url": "https://linkareer.com/activity/373895",
-   "deadline": "2027-03-29",
-   "location": "",
-   "pay": "",
-   "edu": "",
-   "student": false,
-   "content": false,
-   "first_seen": "2026-12-29"
-  },
-  {
-   "id": "링커리어:373893",
-   "source": "링커리어",
-   "type": "인턴",
-   "title": "[미국인턴/네바다] US Pharmatech 라스베이거스 창고·생산관리·영업지원·QC/QA·사무보조 인턴 채용",
-   "org": "US Pharmatech Inc.",
-   "url": "https://linkareer.com/activity/373893",
-   "deadline": "2027-03-29",
-   "location": "",
-   "pay": "",
-   "edu": "",
-   "student": false,
-   "content": false,
-   "first_seen": "2026-12-29"
-  },
-  {
    "id": "링커리어:374539",
    "source": "링커리어",
    "type": "대외활동",
@@ -5701,21 +5626,6 @@
    "first_seen": "2026-12-31"
   },
   {
-   "id": "링커리어:374420",
-   "source": "링커리어",
-   "type": "서포터즈",
-   "title": "일본어 동아리 [일어남] 신입 부원 모집",
-   "org": "일어남",
-   "url": "https://linkareer.com/activity/374420",
-   "deadline": "2027-03-30",
-   "location": "",
-   "pay": "",
-   "edu": "",
-   "student": true,
-   "content": false,
-   "first_seen": "2026-12-31"
-  },
-  {
    "id": "링커리어:374386",
    "source": "링커리어",
    "type": "서포터즈",
@@ -5746,6 +5656,21 @@
    "first_seen": "2026-12-31"
   },
   {
+   "id": "링커리어:374761",
+   "source": "링커리어",
+   "type": "인턴",
+   "title": "[피클플러스] CX Manager (채팅상담·AI 활용, 연 환산 총보상 4,080만원 수준)",
+   "org": "피클플러스",
+   "url": "https://linkareer.com/activity/374761",
+   "deadline": "2027-03-30",
+   "location": "",
+   "pay": "",
+   "edu": "",
+   "student": false,
+   "content": false,
+   "first_seen": "2026-12-31"
+  },
+  {
    "id": "링커리어:374686",
    "source": "링커리어",
    "type": "인턴",
@@ -5758,6 +5683,36 @@
    "edu": "",
    "student": false,
    "content": true,
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "링커리어:374661",
+   "source": "링커리어",
+   "type": "인턴",
+   "title": "[일본사업본부] 틱톡샵 마케팅 인턴 (채용연계형)",
+   "org": "올리브인터내셔널",
+   "url": "https://linkareer.com/activity/374661",
+   "deadline": "2027-03-30",
+   "location": "",
+   "pay": "",
+   "edu": "",
+   "student": false,
+   "content": true,
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "링커리어:374657",
+   "source": "링커리어",
+   "type": "인턴",
+   "title": "[미국/텍사스] Hyundai Digitech Inc. 생산 품질관리(QA) 인턴 채용",
+   "org": "Hyundai Digitech Inc.",
+   "url": "https://linkareer.com/activity/374657",
+   "deadline": "2027-03-30",
+   "location": "",
+   "pay": "",
+   "edu": "",
+   "student": false,
+   "content": false,
    "first_seen": "2026-12-31"
   },
   {
@@ -5803,6 +5758,21 @@
    "edu": "",
    "student": false,
    "content": false,
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "링커리어:374633",
+   "source": "링커리어",
+   "type": "인턴",
+   "title": "[인턴] [뷰티&헬스] 콘텐츠 마케터",
+   "org": "크픽",
+   "url": "https://linkareer.com/activity/374633",
+   "deadline": "2027-03-30",
+   "location": "",
+   "pay": "",
+   "edu": "",
+   "student": false,
+   "content": true,
    "first_seen": "2026-12-31"
   },
   {
@@ -6046,18 +6016,33 @@
    "first_seen": "2026-12-31"
   },
   {
-   "id": "링커리어:374657",
+   "id": "링커리어:374739",
    "source": "링커리어",
    "type": "인턴",
-   "title": "[미국/텍사스] Hyundai Digitech Inc. 생산 품질관리(QA) 인턴 채용",
-   "org": "Hyundai Digitech Inc.",
-   "url": "https://linkareer.com/activity/374657",
+   "title": "[TainAI] [인턴] 글로벌 GTM",
+   "org": "타인에이아이",
+   "url": "https://linkareer.com/activity/374739",
    "deadline": "2027-03-31",
    "location": "",
    "pay": "",
    "edu": "",
    "student": false,
    "content": false,
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "링커리어:374733",
+   "source": "링커리어",
+   "type": "인턴",
+   "title": "[마케팅] 글로벌 틱톡샵 마케팅 채용연계형 인턴사원 모집 (스페인/독일/이탈리아 등)",
+   "org": "주식회사 에이피알",
+   "url": "https://linkareer.com/activity/374733",
+   "deadline": "2027-03-31",
+   "location": "",
+   "pay": "",
+   "edu": "",
+   "student": false,
+   "content": true,
    "first_seen": "2026-12-31"
   },
   {
@@ -6234,7 +6219,7 @@
    "url": "https://www.albamon.com/jobs/detail/120962478",
    "deadline": null,
    "location": "경기도 파주시",
-   "pay": "연봉 30,000,000 원",
+   "pay": "월급 2,300,000 원",
    "edu": "학력무관",
    "student": true,
    "content": true,
@@ -6249,7 +6234,7 @@
    "url": "https://www.albamon.com/jobs/detail/120962477",
    "deadline": null,
    "location": "경기도 파주시",
-   "pay": "연봉 30,000,000 원",
+   "pay": "월급 2,300,000 원",
    "edu": "학력무관",
    "student": true,
    "content": true,
@@ -6264,7 +6249,7 @@
    "url": "https://www.albamon.com/jobs/detail/120962476",
    "deadline": null,
    "location": "경기도 파주시",
-   "pay": "연봉 30,000,000 원",
+   "pay": "월급 2,300,000 원",
    "edu": "학력무관",
    "student": true,
    "content": true,
@@ -6316,6 +6301,21 @@
    "first_seen": "2026-12-30"
   },
   {
+   "id": "알바몬:120979486",
+   "source": "알바몬",
+   "type": "알바",
+   "title": "라이브커머스/ CS / SNS 마케터 채용/콘텐츠 Meta (경력)",
+   "org": "주식회사 포이니시",
+   "url": "https://www.albamon.com/jobs/detail/120979486",
+   "deadline": null,
+   "location": "서울특별시 마포구",
+   "pay": "월급 3,333,333 원",
+   "edu": "학력무관",
+   "student": true,
+   "content": true,
+   "first_seen": "2026-12-31"
+  },
+  {
    "id": "알바천국:148984130",
    "source": "알바천국",
    "type": "알바",
@@ -6325,6 +6325,21 @@
    "deadline": null,
    "location": "서울 강북구",
    "pay": "시급 15,000 원",
+   "edu": "학력무관",
+   "student": true,
+   "content": true,
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "알바천국:148981340",
+   "source": "알바천국",
+   "type": "알바",
+   "title": "영상 단순 컷편집 프리랜서 직원 구인합니다.(재택)",
+   "org": "필름미뇽",
+   "url": "https://www.alba.co.kr/job/Detail?adid=148981340",
+   "deadline": null,
+   "location": "경기 광명시",
+   "pay": "건별 40,000 원",
    "edu": "학력무관",
    "student": true,
    "content": true,
@@ -6374,6 +6389,21 @@
    "student": true,
    "content": true,
    "first_seen": "2026-12-30"
+  },
+  {
+   "id": "알바천국:148981329",
+   "source": "알바천국",
+   "type": "알바",
+   "title": "웨딩영상/본식영상 촬영작가님 모집합니다.",
+   "org": "필름미뇽",
+   "url": "https://www.alba.co.kr/job/Detail?adid=148981329",
+   "deadline": null,
+   "location": "경기 광명시",
+   "pay": "건별 200,000 원",
+   "edu": "학력무관",
+   "student": true,
+   "content": true,
+   "first_seen": "2026-12-31"
   },
   {
    "id": "알바천국:148936242",
@@ -6436,106 +6466,76 @@
    "first_seen": "2026-12-28"
   },
   {
-   "id": "알바천국:148631213",
+   "id": "알바천국:148876829",
    "source": "알바천국",
    "type": "알바",
-   "title": "인근 공장매물 사진촬영 및 부동산 공장관련 유튜브 숏폼 제작 관리직원모집",
-   "org": "주식회사 부동산중개법인서흥",
-   "url": "https://www.alba.co.kr/job/Detail?adid=148631213",
+   "title": "하루 5시간 근무 영상편집 직원 모집",
+   "org": "드림하우스",
+   "url": "https://www.alba.co.kr/job/Detail?adid=148876829",
    "deadline": null,
-   "location": "경기 안산시",
-   "pay": "월급 2,500,000 원",
+   "location": "인천 남동구",
+   "pay": "월급 1,400,000 원",
    "edu": "학력무관",
    "student": true,
    "content": true,
-   "first_seen": "2026-12-29"
+   "first_seen": "2026-12-31"
   },
   {
-   "id": "알바천국:148945089",
+   "id": "알바천국:148952629",
    "source": "알바천국",
    "type": "알바",
-   "title": "k-star엔터테인먼트에서 촬영팀을 모집합니다.",
-   "org": "유한회사 레드아게이트",
-   "url": "https://www.alba.co.kr/job/Detail?adid=148945089",
+   "title": "AI 영상 제작 마케팅 크루 모집",
+   "org": "주식회사 질경이",
+   "url": "https://www.alba.co.kr/job/Detail?adid=148952629",
    "deadline": null,
-   "location": "서울 강남구",
-   "pay": "월급 3,000,000 원",
+   "location": "서울 서초구",
+   "pay": "월급 1,000,000 원",
    "edu": "학력무관",
    "student": true,
    "content": true,
-   "first_seen": "2026-12-29"
+   "first_seen": "2026-12-31"
   },
   {
-   "id": "알바천국:148772605",
+   "id": "알바천국:148906250",
    "source": "알바천국",
    "type": "알바",
-   "title": "분양대행사 촬영, 유튜브 PD 직군 모집[기본급 250 + 인센티브 지급]",
-   "org": "일월그룹",
-   "url": "https://www.alba.co.kr/job/Detail?adid=148772605",
+   "title": "AI 광고·릴스 영상 제작자 채용 (주 5일, 10~14시)",
+   "org": "림팩스컨설팅",
+   "url": "https://www.alba.co.kr/job/Detail?adid=148906250",
    "deadline": null,
-   "location": "경기 파주시",
+   "location": "서울 금천구",
+   "pay": "월급 1,300,000 원",
+   "edu": "대학교(4년)졸업 이상",
+   "student": false,
+   "content": true,
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "알바천국:148861824",
+   "source": "알바천국",
+   "type": "알바",
+   "title": "[콘텐츠 제작] 재미없는 영상은 못 참는 분 대환영",
+   "org": "주식회사 티디비",
+   "url": "https://www.alba.co.kr/job/Detail?adid=148861824",
+   "deadline": null,
+   "location": "경기 하남시",
    "pay": "연봉 30,000,000 원",
    "edu": "학력무관",
    "student": true,
    "content": true,
-   "first_seen": "2026-12-29"
+   "first_seen": "2026-12-31"
   },
   {
-   "id": "알바천국:148879600",
+   "id": "알바천국:148965080",
    "source": "알바천국",
    "type": "알바",
-   "title": "한국소방학원 강의 촬영 아르바이트 모집",
-   "org": "주식회사 한국학원",
-   "url": "https://www.alba.co.kr/job/Detail?adid=148879600",
+   "title": "(주)하모니과메기 콘텐츠 마케터 경력 인재 채용",
+   "org": "주식회사 하모니과메기",
+   "url": "https://www.alba.co.kr/job/Detail?adid=148965080",
    "deadline": null,
-   "location": "대구 전체",
-   "pay": "시급 10,700 원",
-   "edu": "학력무관",
-   "student": true,
-   "content": true,
-   "first_seen": "2026-12-29"
-  },
-  {
-   "id": "알바천국:148856918",
-   "source": "알바천국",
-   "type": "알바",
-   "title": "[건당 8만원] 아이폰 촬영 작가 모집 (부산지점)",
-   "org": "주식회사 드뉴",
-   "url": "https://www.alba.co.kr/job/Detail?adid=148856918",
-   "deadline": null,
-   "location": "경기 김포시",
-   "pay": "건별 80,000 원",
-   "edu": "학력무관",
-   "student": true,
-   "content": true,
-   "first_seen": "2026-12-30"
-  },
-  {
-   "id": "알바천국:148839301",
-   "source": "알바천국",
-   "type": "알바",
-   "title": "SNS 마케팅 숏폼제작 및 사무보조 직원구합니다",
-   "org": "(주)더커피",
-   "url": "https://www.alba.co.kr/job/Detail?adid=148839301",
-   "deadline": null,
-   "location": "부산 강서구",
-   "pay": "시급 12,000 원",
-   "edu": "학력무관",
-   "student": true,
-   "content": true,
-   "first_seen": "2026-12-30"
-  },
-  {
-   "id": "알바천국:148981340",
-   "source": "알바천국",
-   "type": "알바",
-   "title": "영상 단순 컷편집 프리랜서 직원 구인합니다.(재택)",
-   "org": "필름미뇽",
-   "url": "https://www.alba.co.kr/job/Detail?adid=148981340",
-   "deadline": null,
-   "location": "경기 광명시",
-   "pay": "건별 40,000 원",
-   "edu": "학력무관",
+   "location": "경북 포항시",
+   "pay": "연봉 36,000,000 원",
+   "edu": "고등학교 졸업 이상",
    "student": true,
    "content": true,
    "first_seen": "2026-12-31"
@@ -6659,21 +6659,6 @@
    "student": true,
    "content": true,
    "first_seen": "2026-12-28"
-  },
-  {
-   "id": "알바천국:148861824",
-   "source": "알바천국",
-   "type": "알바",
-   "title": "[콘텐츠 제작] 재미없는 영상은 못 참는 분 대환영",
-   "org": "주식회사 티디비",
-   "url": "https://www.alba.co.kr/job/Detail?adid=148861824",
-   "deadline": null,
-   "location": "경기 하남시",
-   "pay": "연봉 30,000,000 원",
-   "edu": "학력무관",
-   "student": true,
-   "content": true,
-   "first_seen": "2026-12-31"
   }
  ]
 }
