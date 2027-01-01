@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T02:36+09:00",
+ "updated_at": "2027-01-01T11:15+09:00",
  "sources": {
   "사람인": {
    "ok": false,
@@ -11,7 +11,7 @@
   },
   "알바몬/알바천국": {
    "ok": true,
-   "count": 54
+   "count": 56
   }
  },
  "posts": [
@@ -1036,6 +1036,21 @@
    "first_seen": "2026-12-30"
   },
   {
+   "id": "알바몬:121005069",
+   "source": "알바몬",
+   "type": "알바",
+   "title": "[대치/메가스터디] MEXX학원 강의 촬영 사원 모집",
+   "org": "인터프로셀",
+   "url": "https://www.albamon.com/jobs/detail/121005069",
+   "deadline": "2027-01-08",
+   "location": "서울 강남구",
+   "pay": "월급 2,403,000 원",
+   "edu": "학력무관",
+   "student": true,
+   "content": true,
+   "first_seen": "2027-01-01"
+  },
+  {
    "id": "알바몬:121014870",
    "source": "알바몬",
    "type": "알바",
@@ -1075,21 +1090,6 @@
    "deadline": "2027-01-08",
    "location": "서울 마포구",
    "pay": "월급 2,250,000 원",
-   "edu": "학력무관",
-   "student": true,
-   "content": true,
-   "first_seen": "2027-01-01"
-  },
-  {
-   "id": "알바몬:121005069",
-   "source": "알바몬",
-   "type": "알바",
-   "title": "[대치/메가스터디] MEXX학원 강의 촬영 사원 모집",
-   "org": "인터프로셀",
-   "url": "https://www.albamon.com/jobs/detail/121005069",
-   "deadline": "2027-01-08",
-   "location": "서울 강남구",
-   "pay": "월급 2,403,000 원",
    "edu": "학력무관",
    "student": true,
    "content": true,
@@ -2461,21 +2461,6 @@
    "first_seen": "2026-12-30"
   },
   {
-   "id": "알바몬:120981714",
-   "source": "알바몬",
-   "type": "알바",
-   "title": "[상암/스튜디오/신입가능] 서울경제TV 영상팀 카메라보조 채용",
-   "org": "서울경제티브이 , ㈜엠제이플렉스",
-   "url": "https://www.albamon.com/jobs/detail/120981714",
-   "deadline": "2027-01-15",
-   "location": "서울 마포구",
-   "pay": "월급 2,236,300 원",
-   "edu": "학력무관",
-   "student": true,
-   "content": true,
-   "first_seen": "2026-12-30"
-  },
-  {
    "id": "알바몬:120991036",
    "source": "알바몬",
    "type": "알바",
@@ -2486,6 +2471,21 @@
    "location": "울산 남구",
    "pay": "월급 2,507,800 원",
    "edu": "고등학교 졸업 이상",
+   "student": true,
+   "content": true,
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "알바몬:120981714",
+   "source": "알바몬",
+   "type": "알바",
+   "title": "[상암/스튜디오/신입가능] 서울경제TV 영상팀 카메라보조 채용",
+   "org": "서울경제티브이 , ㈜엠제이플렉스",
+   "url": "https://www.albamon.com/jobs/detail/120981714",
+   "deadline": "2027-01-15",
+   "location": "서울 마포구",
+   "pay": "월급 2,236,300 원",
+   "edu": "학력무관",
    "student": true,
    "content": true,
    "first_seen": "2026-12-30"
@@ -6166,49 +6166,19 @@
    "first_seen": "2026-12-29"
   },
   {
-   "id": "알바몬:120962478",
-   "source": "알바몬",
-   "type": "알바",
-   "title": "★기본250+인센티브★빵터치는 회사에서 조회수 터지는 영상 만들어볼 사람",
-   "org": "일월그룹",
-   "url": "https://www.albamon.com/jobs/detail/120962478",
-   "deadline": null,
-   "location": "경기도 파주시",
-   "pay": "월급 2,300,000 원",
-   "edu": "학력무관",
-   "student": true,
-   "content": true,
-   "first_seen": "2026-12-30"
-  },
-  {
-   "id": "알바몬:120962477",
-   "source": "알바몬",
-   "type": "알바",
-   "title": "[영상편집] 유튜브/릴스/숏츠 좋아하는분★기본급+인센 (동종업비교불가)",
-   "org": "일월그룹",
-   "url": "https://www.albamon.com/jobs/detail/120962477",
-   "deadline": null,
-   "location": "경기도 파주시",
-   "pay": "월급 2,300,000 원",
-   "edu": "학력무관",
-   "student": true,
-   "content": true,
-   "first_seen": "2026-12-30"
-  },
-  {
-   "id": "알바몬:120962476",
+   "id": "알바몬:121005988",
    "source": "알바몬",
    "type": "알바",
    "title": "영상 좀 만져봤다면 무조건 클릭★기본250+인센티브 말도안됨★",
    "org": "일월그룹",
-   "url": "https://www.albamon.com/jobs/detail/120962476",
+   "url": "https://www.albamon.com/jobs/detail/121005988",
    "deadline": null,
    "location": "경기도 파주시",
    "pay": "월급 2,300,000 원",
    "edu": "학력무관",
    "student": true,
    "content": true,
-   "first_seen": "2026-12-30"
+   "first_seen": "2027-01-01"
   },
   {
    "id": "알바몬:121005986",
@@ -6224,6 +6194,36 @@
    "student": true,
    "content": true,
    "first_seen": "2027-01-01"
+  },
+  {
+   "id": "알바몬:121005985",
+   "source": "알바몬",
+   "type": "알바",
+   "title": "[영상편집] 유튜브/릴스/숏츠 좋아하는분★기본급+인센 (동종업비교불가)",
+   "org": "일월그룹",
+   "url": "https://www.albamon.com/jobs/detail/121005985",
+   "deadline": null,
+   "location": "경기도 파주시",
+   "pay": "월급 2,300,000 원",
+   "edu": "학력무관",
+   "student": true,
+   "content": true,
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "알바몬:120962478",
+   "source": "알바몬",
+   "type": "알바",
+   "title": "★기본250+인센티브★빵터치는 회사에서 조회수 터지는 영상 만들어볼 사람",
+   "org": "일월그룹",
+   "url": "https://www.albamon.com/jobs/detail/120962478",
+   "deadline": null,
+   "location": "경기도 파주시",
+   "pay": "월급 2,300,000 원",
+   "edu": "학력무관",
+   "student": true,
+   "content": true,
+   "first_seen": "2026-12-30"
   },
   {
    "id": "알바몬:120970296",
@@ -6346,6 +6346,51 @@
    "first_seen": "2026-12-30"
   },
   {
+   "id": "알바천국:148876829",
+   "source": "알바천국",
+   "type": "알바",
+   "title": "하루 5시간 근무 영상편집 직원 모집",
+   "org": "드림하우스",
+   "url": "https://www.alba.co.kr/job/Detail?adid=148876829",
+   "deadline": null,
+   "location": "인천 남동구",
+   "pay": "월급 1,400,000 원",
+   "edu": "학력무관",
+   "student": true,
+   "content": true,
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "알바천국:148981329",
+   "source": "알바천국",
+   "type": "알바",
+   "title": "웨딩영상/본식영상 촬영작가님 모집합니다.",
+   "org": "필름미뇽",
+   "url": "https://www.alba.co.kr/job/Detail?adid=148981329",
+   "deadline": null,
+   "location": "경기 광명시",
+   "pay": "건별 200,000 원",
+   "edu": "학력무관",
+   "student": true,
+   "content": true,
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "알바천국:148952629",
+   "source": "알바천국",
+   "type": "알바",
+   "title": "AI 영상 제작 마케팅 크루 모집",
+   "org": "주식회사 질경이",
+   "url": "https://www.alba.co.kr/job/Detail?adid=148952629",
+   "deadline": null,
+   "location": "서울 서초구",
+   "pay": "월급 1,000,000 원",
+   "edu": "학력무관",
+   "student": true,
+   "content": true,
+   "first_seen": "2027-01-01"
+  },
+  {
    "id": "알바천국:148936242",
    "source": "알바천국",
    "type": "알바",
@@ -6374,6 +6419,36 @@
    "student": true,
    "content": true,
    "first_seen": "2026-12-28"
+  },
+  {
+   "id": "알바천국:148906250",
+   "source": "알바천국",
+   "type": "알바",
+   "title": "AI 광고·릴스 영상 제작자 채용 (주 5일, 10~14시)",
+   "org": "림팩스컨설팅",
+   "url": "https://www.alba.co.kr/job/Detail?adid=148906250",
+   "deadline": null,
+   "location": "서울 금천구",
+   "pay": "월급 1,300,000 원",
+   "edu": "대학교(4년)졸업 이상",
+   "student": false,
+   "content": true,
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "알바천국:148861824",
+   "source": "알바천국",
+   "type": "알바",
+   "title": "[콘텐츠 제작] 재미없는 영상은 못 참는 분 대환영",
+   "org": "주식회사 티디비",
+   "url": "https://www.alba.co.kr/job/Detail?adid=148861824",
+   "deadline": null,
+   "location": "경기 하남시",
+   "pay": "연봉 30,000,000 원",
+   "edu": "학력무관",
+   "student": true,
+   "content": true,
+   "first_seen": "2027-01-01"
   },
   {
    "id": "알바천국:148845914",
@@ -6406,76 +6481,16 @@
    "first_seen": "2026-12-28"
   },
   {
-   "id": "알바천국:148631213",
+   "id": "알바천국:148965080",
    "source": "알바천국",
    "type": "알바",
-   "title": "인근 공장매물 사진촬영 및 부동산 공장관련 유튜브 숏폼 제작 관리직원모집",
-   "org": "주식회사 부동산중개법인서흥",
-   "url": "https://www.alba.co.kr/job/Detail?adid=148631213",
+   "title": "(주)하모니과메기 콘텐츠 마케터 경력 인재 채용",
+   "org": "주식회사 하모니과메기",
+   "url": "https://www.alba.co.kr/job/Detail?adid=148965080",
    "deadline": null,
-   "location": "경기 안산시",
-   "pay": "월급 2,500,000 원",
-   "edu": "학력무관",
-   "student": true,
-   "content": true,
-   "first_seen": "2027-01-01"
-  },
-  {
-   "id": "알바천국:148945089",
-   "source": "알바천국",
-   "type": "알바",
-   "title": "k-star엔터테인먼트에서 촬영팀을 모집합니다.",
-   "org": "유한회사 레드아게이트",
-   "url": "https://www.alba.co.kr/job/Detail?adid=148945089",
-   "deadline": null,
-   "location": "서울 강남구",
-   "pay": "월급 3,000,000 원",
-   "edu": "학력무관",
-   "student": true,
-   "content": true,
-   "first_seen": "2027-01-01"
-  },
-  {
-   "id": "알바천국:148772605",
-   "source": "알바천국",
-   "type": "알바",
-   "title": "분양대행사 촬영, 유튜브 PD 직군 모집[기본급 250 + 인센티브 지급]",
-   "org": "일월그룹",
-   "url": "https://www.alba.co.kr/job/Detail?adid=148772605",
-   "deadline": null,
-   "location": "경기 파주시",
-   "pay": "연봉 30,000,000 원",
-   "edu": "학력무관",
-   "student": true,
-   "content": true,
-   "first_seen": "2027-01-01"
-  },
-  {
-   "id": "알바천국:148879600",
-   "source": "알바천국",
-   "type": "알바",
-   "title": "한국소방학원 강의 촬영 아르바이트 모집",
-   "org": "주식회사 한국학원",
-   "url": "https://www.alba.co.kr/job/Detail?adid=148879600",
-   "deadline": null,
-   "location": "대구 전체",
-   "pay": "시급 10,700 원",
-   "edu": "학력무관",
-   "student": true,
-   "content": true,
-   "first_seen": "2027-01-01"
-  },
-  {
-   "id": "알바천국:148856918",
-   "source": "알바천국",
-   "type": "알바",
-   "title": "[건당 8만원] 아이폰 촬영 작가 모집 (부산지점)",
-   "org": "주식회사 드뉴",
-   "url": "https://www.alba.co.kr/job/Detail?adid=148856918",
-   "deadline": null,
-   "location": "경기 김포시",
-   "pay": "건별 80,000 원",
-   "edu": "학력무관",
+   "location": "경북 포항시",
+   "pay": "연봉 36,000,000 원",
+   "edu": "고등학교 졸업 이상",
    "student": true,
    "content": true,
    "first_seen": "2027-01-01"
@@ -6584,36 +6599,6 @@
    "student": true,
    "content": true,
    "first_seen": "2026-12-28"
-  },
-  {
-   "id": "알바천국:148809025",
-   "source": "알바천국",
-   "type": "알바",
-   "title": "[전략홍보팀] 마케팅 홍보, 콘텐츠 운영에 자신있는 트랜디한 인재를 모십니다",
-   "org": "어닝플래이스",
-   "url": "https://www.alba.co.kr/job/Detail?adid=148809025",
-   "deadline": null,
-   "location": "부산 수영구",
-   "pay": "월급 2,200,000 원",
-   "edu": "고등학교 졸업 이상",
-   "student": true,
-   "content": true,
-   "first_seen": "2026-12-28"
-  },
-  {
-   "id": "알바천국:148839669",
-   "source": "알바천국",
-   "type": "알바",
-   "title": "[더나은축산 / 더나은정육점] 온라인 사업 구축 및 마케팅 담당",
-   "org": "주식회사 더나은축산",
-   "url": "https://www.alba.co.kr/job/Detail?adid=148839669",
-   "deadline": null,
-   "location": "대전 대덕구",
-   "pay": "월급 2,250,000 원",
-   "edu": "학력무관",
-   "student": true,
-   "content": true,
-   "first_seen": "2027-01-01"
   }
  ]
 }
