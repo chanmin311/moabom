@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T02:50+09:00",
+ "updated_at": "2027-01-02T11:18+09:00",
  "sources": {
   "사람인": {
    "ok": false,
@@ -11,7 +11,7 @@
   },
   "알바몬/알바천국": {
    "ok": true,
-   "count": 56
+   "count": 54
   }
  },
  "posts": [
@@ -404,21 +404,6 @@
    "student": false,
    "content": false,
    "first_seen": "2026-12-30"
-  },
-  {
-   "id": "알바몬:121009518",
-   "source": "알바몬",
-   "type": "알바",
-   "title": "[뚝섬역/중식지원] 신세계쇼핑 사무보조 및 숏폼제작보조",
-   "org": "㈜에이치알비젼",
-   "url": "https://www.albamon.com/jobs/detail/121009518",
-   "deadline": "2027-01-05",
-   "location": "서울 성동구",
-   "pay": "월급 2,275,500 원",
-   "edu": "고등학교 졸업 이상",
-   "student": true,
-   "content": true,
-   "first_seen": "2027-01-01"
   },
   {
    "id": "알바천국:148966954",
@@ -6256,6 +6241,21 @@
    "first_seen": "2027-01-02"
   },
   {
+   "id": "알바몬:121013730",
+   "source": "알바몬",
+   "type": "알바",
+   "title": "글라픽스 자동차매장 썬팅 웹디자인& SNS 촬영, 편집 담당자",
+   "org": "글라픽스",
+   "url": "https://www.albamon.com/jobs/detail/121013730",
+   "deadline": null,
+   "location": "경기 부천시",
+   "pay": "연봉 32,400,000 원",
+   "edu": "학력무관",
+   "student": true,
+   "content": true,
+   "first_seen": "2027-01-02"
+  },
+  {
    "id": "알바천국:148984130",
    "source": "알바천국",
    "type": "알바",
@@ -6451,21 +6451,6 @@
    "first_seen": "2026-12-28"
   },
   {
-   "id": "알바천국:148965080",
-   "source": "알바천국",
-   "type": "알바",
-   "title": "(주)하모니과메기 콘텐츠 마케터 경력 인재 채용",
-   "org": "주식회사 하모니과메기",
-   "url": "https://www.alba.co.kr/job/Detail?adid=148965080",
-   "deadline": null,
-   "location": "경북 포항시",
-   "pay": "연봉 36,000,000 원",
-   "edu": "고등학교 졸업 이상",
-   "student": true,
-   "content": true,
-   "first_seen": "2027-01-01"
-  },
-  {
    "id": "알바천국:148631213",
    "source": "알바천국",
    "type": "알바",
@@ -6479,6 +6464,21 @@
    "student": true,
    "content": true,
    "first_seen": "2027-01-02"
+  },
+  {
+   "id": "알바천국:148965080",
+   "source": "알바천국",
+   "type": "알바",
+   "title": "(주)하모니과메기 콘텐츠 마케터 경력 인재 채용",
+   "org": "주식회사 하모니과메기",
+   "url": "https://www.alba.co.kr/job/Detail?adid=148965080",
+   "deadline": null,
+   "location": "경북 포항시",
+   "pay": "연봉 36,000,000 원",
+   "edu": "고등학교 졸업 이상",
+   "student": true,
+   "content": true,
+   "first_seen": "2027-01-01"
   },
   {
    "id": "알바천국:148858024",
@@ -6541,19 +6541,19 @@
    "first_seen": "2026-12-30"
   },
   {
-   "id": "알바천국:148899527",
+   "id": "알바천국:148899532",
    "source": "알바천국",
    "type": "알바",
    "title": "[교육비지원/자격증취득] AI콘텐츠제작/실내(건축)디자인/컴활/전산회계,세무",
    "org": "부경인재개발교육원",
-   "url": "https://www.alba.co.kr/job/Detail?adid=148899527",
+   "url": "https://www.alba.co.kr/job/Detail?adid=148899532",
    "deadline": null,
    "location": "",
    "pay": "",
    "edu": "학력무관",
    "student": true,
    "content": true,
-   "first_seen": "2026-12-30"
+   "first_seen": "2027-01-02"
   },
   {
    "id": "알바천국:148871016",
